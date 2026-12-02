@@ -1,0 +1,2 @@
+*.py text eol=lf
+original/code02/mrbi.py -text
