@@ -11,6 +11,26 @@ import torch
 from experiments.mdeq_headroom import Map, REVISION, metrics
 
 
+def align_post_fuse_norm(model, state, args, apply_norm):
+    """Match the known post-fusion normalization layout of the checkpoint."""
+    expected = set(model.state_dict())
+    actual = set(state)
+    missing, extra = expected-actual, actual-expected
+    if not missing and not extra:
+        return []
+    paths = [f"full_stage.post_fuse_layers.{i}.conv" for i in range(4)]
+    if missing != {p+".weight" for p in paths} or extra != {p+".weight_"+s for p in paths for s in ("g","v")}:
+        raise RuntimeError(f"Unrecognized checkpoint layout: missing={sorted(missing)}, unexpected={sorted(extra)}")
+    for path in paths:
+        layer = model.get_submodule(path)
+        if not isinstance(layer, torch.nn.Conv2d) or hasattr(layer, "_deq_norm"):
+            raise RuntimeError(f"Unexpected layer type or normalization at {path}")
+        apply_norm(layer, args=args)
+    if set(model.state_dict()) != actual:
+        raise RuntimeError("Checkpoint layout still differs after normalization alignment")
+    return paths
+
+
 def load_imagenet(upstream, checkpoint, device):
     rev=subprocess.check_output(["git","-C",str(upstream),"rev-parse","HEAD"],text=True).strip()
     if rev!=REVISION:
@@ -21,7 +41,7 @@ def load_imagenet(upstream, checkpoint, device):
     sys.path[:0]=[str(upstream),str(folder)]
     from models.mdeq import MDEQClsNet
     from torchdeq.utils import add_deq_args
-    from torchdeq.norm import reset_norm
+    from torchdeq.norm import reset_norm, apply_norm
     from torchdeq.solver.fp_iter import fixed_point_iter
     parser=argparse.ArgumentParser()
     add_deq_args(parser)
@@ -38,7 +58,11 @@ def load_imagenet(upstream, checkpoint, device):
     if all(k.startswith("module.") for k in state):
         state={k[7:]:v for k,v in state.items()}
         wrapper+="+module_prefix"
+    aligned = align_post_fuse_norm(model, state, args, apply_norm)
+    if aligned:
+        wrapper += "+post_fuse_weight_norm"
     model.load_state_dict(state,strict=True)
+    model._checkpoint_aligned_layers = aligned
     return model.to(device).eval(),reset_norm,fixed_point_iter,args,wrapper
 
 
@@ -72,7 +96,7 @@ def main():
     if not torch.isfinite(official).all() or not torch.isfinite(rr).all():
         raise RuntimeError("Nonfinite preflight output")
     result=dict(upstream_revision=REVISION,checkpoint_sha256=hashlib.sha256(a.checkpoint.read_bytes()).hexdigest(),
-        checkpoint_wrapper=wrapper,strict_load=True,synthetic_input=True,accuracy_evaluated=False,
+        checkpoint_wrapper=wrapper,aligned_normalization_layers=model._checkpoint_aligned_layers,strict_load=True,synthetic_input=True,accuracy_evaluated=False,
         latent_dimension=f.zero.shape[1],branch_shapes=[list(s[1:]) for s in f.shapes],
         logits_shape=list(official.shape),logits_max_abs_difference=(replay-official).abs().max().item(),
         solver_map_calls=solver_calls,total_map_calls=f.calls,abs_residual=ar.tolist(),relative_residual=rr.tolist(),
