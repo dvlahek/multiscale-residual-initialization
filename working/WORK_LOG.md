@@ -30,3 +30,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 - RFI beats fitted scalar beta at 8/10/20 on development; at10 pooled reduction14.07%, 504/512 wins, mixed downstream accuracy, local control still stronger.
 - Dense smooth tanh exhibits near-fourth-order fixed-C gap scaling; MDEQ does not at sampled radii. MNIST Extreme reference coverage fails across all seeds. No new multiscale performance claim.
 - Proposed next: matched-budget breast-cancer dense trial and operator-gap analysis, not further indiscriminate tuning. No new execution or editor contact.
+
+## 2026-12-03 — Dense matched-budget trial implemented
+
+- Source HEAD ed4db3a6e15667395ea9a057cd851244f1fb9dde. Added experiments/dense_mrbi_reduction.py, tests/test_dense_mrbi_reduction.py and validation/dense_mrbi_reduction_protocol.md. Matched observation counts and separate weighted paired operator diagnostic, all online maps capped and reference diagnostics accounted separately.
+- Primary budget80 multi vs RMS, two predefined practical thresholds. New development inputs, old screened map seeds. No independent confirmation or execution yet. Next inspect outputs; stop if gate fails.
