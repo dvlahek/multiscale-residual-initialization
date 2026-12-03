@@ -97,3 +97,7 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-03 — Author writing style requirement
 
 - Source HEAD 16f7bfe4e44c3207e45ed8c14e1ce45d55c35e3d. Read author's TNNLS PDF and Wikipedia language guidance. Applied style pass to all current revised prose and table notes, verified equations/table bodies unchanged and matching 11-page clean/marked builds. Full Numerical Algorithms PDF now checked for scalar citation. Added working/WRITING_STYLE.md as binding project rule. Local package only; no manuscript committed. No new runs or editor contact.
+
+## 2026-12-03 — Stage 3 full manuscript narrative
+
+- Source HEAD caa8600edfd7c9cfa1c66f9b34405360a6030aef. Local-only Stage 3 package, revised front matter, related work and conclusion, verified reviewer references and matrix ensemble definitions, 10-page clean and cumulative blue PDFs. No changes to numerical evidence or methodology equations. Obsolete appendix preserved as historical source only. Next point-by-point response, authors and final layout/evidence checks. No new experiments or editor contact.
