@@ -12,3 +12,10 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 - Independent consultation brief and verbatim reviews prepared separately for Claude, with original manuscript supplied by owner. No Claude answer available yet. No further geometry search authorized at this point.
 - Owner requests persistent checkpoint updates after every article-relevant conversation/work unit, so a new TPAML chat can resume using GitHub. Added this handoff system and README pointer. No automation/Actions or deletion performed.
 - Next: read Claude recommendation once provided; assess novelty and rigorous integration; then graph-domain/response/manuscript work. Source and validation files, not chat recollection, govern exact numbers.
+
+## 2026-12-03 — Independent consultation assessed
+
+- Source HEAD: `47d72583c5e0a6af96e7c0213410a66415e42c38`. Read the owner's uploaded consultation and compared its predictions with the recorded MRBI-RF run and actual code.
+- Main recommendation: GSRR family, nominal RFI as zero-scale member; MRBI as scientific origin and reduction question. User preference to keep MRBI central remains; name and editorial strategy undecided.
+- Corrected several technical points: normalized probes are not Gaussian for Stein; C^4 alone does not justify sixth-order remainder; affine result extends to approximate roots; finite-sample scale assignment need not cancel; even curvature misses odd nonlinearities; old CSV does not store individual +/- probes. Added normal-equation operator perturbation bound as a mathematical target.
+- Proposed minimal diagnostic: affine/cubic unit tests, even and odd curvature plus direct matched-moment gaps on calibration data, dense nonlinear regimes, beta-I baseline. No code/run launched, no editor contacted, no external novelty verification. See [assessment](CONSULTATION_ASSESSMENT.md).

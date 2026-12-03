@@ -1,8 +1,8 @@
 # MASTER CHECKPOINT — TPAML / TPAMI revision
 
 **Last updated:** 2026-12-03  
-**Research source HEAD before this checkpoint:** `484d15aa70060a9677c0ad8e2ea19cbc42c15a09`  
-**Status:** Major revision in progress; MRBI-RF development finished; independent scientific recommendation from Claude pending (user will supply it).  
+**Research source HEAD before this checkpoint:** `47d72583c5e0a6af96e7c0213410a66415e42c38`  
+**Status:** Major revision in progress; MRBI-RF development finished; independent consultation received and critically assessed. See [consultation assessment](CONSULTATION_ASSESSMENT.md).  
 **Read first:** this document, then [working log](WORK_LOG.md), then relevant validation protocols/results. The repository code, raw local artifacts and verified numerical tables take precedence over this summary.
 
 ## 0. Continuation protocol for every relevant chat
@@ -13,7 +13,7 @@ These are temporary private-repository working records. The owner intends to rem
 
 ## 1. Article and review obligations
 
-Original title: *Initialization as Inference Design in Implicit Equilibrium Models via Multiscale Residual Localization*. TPAMI-2026-04-1433; Major Revision received 2026-12-01; official due date 2027-01-30; working target 2026-12-15. Original submission mistakenly marked Survey; intended regular research paper, clarify with editorial office. Editor asks 12 pages including refs, biographies/photos; clean PDF and separate point-by-point response; optional marked copy separately. Original manuscript ~16 pages. Do not upload unpublished manuscript/reviewer text to GitHub. User has a separate Claude consultation brief and original reports in chat attachments; Claude's response has not yet been received.
+Original title: *Initialization as Inference Design in Implicit Equilibrium Models via Multiscale Residual Localization*. TPAMI-2026-04-1433; Major Revision received 2026-12-01; official due date 2027-01-30; working target 2026-12-15. Original submission mistakenly marked Survey; intended regular research paper, clarify with editorial office. Editor asks 12 pages including refs, biographies/photos; clean PDF and separate point-by-point response; optional marked copy separately. Original manuscript ~16 pages. Do not upload unpublished manuscript/reviewer text to GitHub. User has a separate Claude consultation brief and original reports in chat attachments; Claude's response was received and read on 2026-12-03; our critical assessment is in [CONSULTATION_ASSESSMENT.md](CONSULTATION_ASSESSMENT.md).
 
 Review issues (paraphrases, not verbatim):
 - R1: unreliable standalone MRBI; hybrid fallback confound; limited downstream accuracy gain; trained large DEQ evaluation; local theory not global guarantee; inconsistent full runtime/NFE; paper type/page limit. Significance rating Fair.
@@ -59,11 +59,11 @@ All figures below summarize previously reported/recorded experiments; consult li
 
 ## 4. Current scientific decision
 
-User insists on preserving MRBI as central idea and integrating RFI as a genuine extension, not simply relabeling it. Need satisfy reviewers, not force a positive outcome. Current evidence supports RFI; it does not support a practical incremental benefit of explicit multiscale perturbations. Clean noninferiority does not establish necessity or equality across all metrics. All negative results retained. Multiple stop rules failed, so pause additional geometry parameter searches until independent recommendation. Potentially useful direction: mathematically characterize when multiscale observations reduce to an efficient residual correction, with a nontrivial theorem or testable prediction. Do not claim a new theorem from a standard identity alone; verify novelty against learned initializers, inverse-action/preconditioning, multisecant/quasi-Newton and related work. Consider whether substantial method change requires editorial clarification. No final title/abstract/contribution decision yet.
+User insists on preserving MRBI as central idea and integrating RFI as a genuine extension, not simply relabeling it. Need satisfy reviewers, not force a positive outcome. Current evidence supports RFI; it does not support a practical incremental benefit of explicit multiscale perturbations. Clean noninferiority does not establish necessity or equality across all metrics. All negative results retained. Multiple stop rules failed. Independent consultation now supports a targeted mechanistic screen rather than another parameter sweep; the suggested proof assumptions and curvature diagnostic require correction. See the assessment. Potentially useful direction: mathematically characterize when multiscale observations reduce to an efficient residual correction, with a nontrivial theorem or testable prediction. Do not claim a new theorem from a standard identity alone; verify novelty against learned initializers, inverse-action/preconditioning, multisecant/quasi-Newton and related work. Consider whether substantial method change requires editorial clarification. No final title/abstract/contribution decision yet.
 
 ## 5. Next actions (ordered)
 
-1. User supplies Claude's analysis of original paper, actual reviews, and brief. Critically compare recommendations to code/evidence; identify genuinely new mechanism or theory rather than another tuning sweep.
+1. Consultation received and assessed. Next proposed task: corrected Gaussian/affine matched-moment theory, small curvature screen (even and odd nonlinearity plus direct moment gap), and scalar beta-I control. See [assessment](CONSULTATION_ASSESSMENT.md). No new experiment launched; no final method naming or AE contact authorized.
 2. Decide defensible MRBI/RFI integration, or explicitly separate them if evidence demands. Design at most targeted, prespecified decisive experiments if warranted.
 3. IGNN-Solver distinction and optional graph-domain evaluation. Official repository landrarwolf/IGNN-Solver; old dependency versions may conflict with local Python3.13. Avoid transductive leakage. No graph experiment done yet.
 4. Address all reviewer comments explicitly, including corrected vector theory and full computational accounting. Check whether trained model inference adequately addresses R1; no training improvement claim.
@@ -73,4 +73,4 @@ User insists on preserving MRBI as central idea and integrating RFI as a genuine
 
 Private repository `dvlahek/multiscale-residual-initialization`, main. Windows clone `E:\JOB\Develope\multiscale-residual-initialization\multiscale-residual-initialization`; sibling `../torchdeq-reference` pinned above. Local Python3.13.7, PyTorch2.13.0+cu130, RTX5070 Ti Laptop GPU 12GB, CUDA13.0. User runs GPU experiments locally and sends config/CSV/weights; never assume access to local disk. Checkpoints in Downloads mdeq_cifar.pth / mdeq_imagenet.pth; frozen hashes and cohort IDs in validation protocols. ImageNet val+devkit E:/datasets/imagenet. No Actions. Code and validation summaries in GitHub; raw artifacts local. Before reruns preserve output folders; verify hashes; no overlap of calibration/development/test IDs. Use frozen weights for independent confirmations, not repeated tuning on official test cohorts. Check current repository HEAD before any write.
 
-Latest completed run: `python -m experiments.mdeq_mrbi_rf --device cuda --batch 8`, outputs/mdeq_mrbi_rf_dev, config.json, fit.csv, eval_8.csv, eval_32.csv, eval_256.csv, mrbi_rf.pt. Results recorded in linked validation note. No new run currently requested. Claude recommendation is external; do not pretend to have it or promise background processing.
+Latest completed run: `python -m experiments.mdeq_mrbi_rf --device cuda --batch 8`, outputs/mdeq_mrbi_rf_dev, config.json, fit.csv, eval_8.csv, eval_32.csv, eval_256.csv, mrbi_rf.pt. Results recorded in linked validation note. No new run currently launched. Independent consultation has been supplied and reviewed; use the assessment for the next task.
