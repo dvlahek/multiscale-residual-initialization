@@ -69,3 +69,7 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 
 - Source HEAD c94d2c44cee2c5339106b638e328c34379721e33. Read complete second consultation and applied its decision rules to completed A/B results. Both A contrasts pass; B negative for historical MRBI. Recommend freezing new experiments, preserving original scientific question, correcting theory and introducing clearly distinct RFI extension.
 - Added working/SECOND_CONSULTATION_CLOSURE.md: corrected affine assumptions, finite-sample and ridge caveats, no causal overstatement from B, no historical optimizer equivalence, manuscript execution sequence and risks. Proposed title and editorial note await author decision. No new experiments or edits to manuscript; no editor contacted.
+
+## 2026-12-03 — MRBI improvement framing
+
+- Source HEAD 4fbfec122b6149cebda57f23ae682cff626e42e6. Owner proposes RFI as an improvement component of the MRBI framework. Record distinction between original optimizer and evaluated calibrated extension; no untested combined pipeline or multiscale superiority claim. No new runs, title decision, manuscript edit or editorial contact. Continue manuscript assembly.
