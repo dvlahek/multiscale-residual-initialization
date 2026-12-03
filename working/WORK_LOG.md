@@ -85,3 +85,7 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-03 — Stage 1 manuscript methodology
 
 - Source HEAD 4927e6ef698c6c28ff572ad9d78ecc071c8e7ada. Inspected uploaded original LaTeX archive; created local-only stage1 package with revised methodology and integrated draft. Both LaTeX builds succeeded (3-page methodology preview, 14-page integrated working copy). Original manuscript and correspondence not committed. All legacy sections outside methodology still need revision; no submission-ready claim. Next exhibits and results rewrite. No new experiments or editor contact.
+
+## 2026-12-03 — Blue revision marking
+
+- Source HEAD 0e6887d0ad9a6501701d3c303cd1ca3754b35969. Author requests all revisions blue; delivered local clean and marked stage1 source/PDF pair, verified matching text and colors. Record cumulative marking rule for next stages. No scientific change, manuscript committed, new experiment or editor contact.
