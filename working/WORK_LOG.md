@@ -55,3 +55,7 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-03 — Positive evidence and acceptance risk assessment
 
 - Source HEAD b8ac4e4f25e32bfee97830e05dc6c6d2e281f3f3. Reopened dense, ImageNet, HyperDEQ and time-to-target validation reports. Consolidated supported positive claims and their limits in working/CLAIM_EVIDENCE.md. Dense multi beats zero and static learned2 but fails primary RMS contrast; RFI evidence stronger. Acceptance remains uncertain, especially significance and continuity of MRBI. No further multiscale search, no new run or editorial contact.
+
+## 2026-12-03 — Reviewer-directed validation code
+
+- Source HEAD 6cd2adc5eb6c16796d825faaec287eceee80acbc. Implemented frozen scalar test and original MRBI vs matched total F / joint F+J resource envelope multistart. Protocol validation/reviewer_closure_protocol.md. No new method or tuning. Tests added for actual caps and historical accounting; external execution not yet observed. Prepare updated local Claude package with evidence and original reviewer requirements. No manuscript edit or editor contact.

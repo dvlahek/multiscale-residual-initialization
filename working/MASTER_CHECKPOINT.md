@@ -102,3 +102,7 @@ See [dense results](../validation/dense_mrbi_reduction_results.md). All 11,520 e
 ## Current claim discipline
 
 See [CLAIM_EVIDENCE.md](CLAIM_EVIDENCE.md) for positive results, claim limits and reviewer-driven priorities. Full MRBI-RF multi improves several baseline outcomes in dense development but does not beat RMS or nominal RFI at the tightest budget. Do not equate the extension with historical MRBI or claim multiscale-specific benefit. No new experiment initiated; next reviewer closure.
+
+## Reviewer-directed validation implemented
+
+[Protocol](../validation/reviewer_closure_protocol.md). Frozen scalar confirmation on fresh official CIFAR512 at positions5536:6048, no refit; direct historical v1/v1.1 base/hybrid vs per-input F-capped and F+J-capped multistart. Commands in protocol. Await two output directories. No new multiscale search; no numerical execution observed yet. User also requests independent Claude review of revised evidence/response coverage, supplied as local consultation package (not committed).
