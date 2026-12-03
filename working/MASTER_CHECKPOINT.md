@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-03  
 **Research source HEAD before this checkpoint:** `47d72583c5e0a6af96e7c0213410a66415e42c38`  
-**Status:** Major revision in progress; MRBI-RF development finished; independent consultation received and critically assessed. See [consultation assessment](CONSULTATION_ASSESSMENT.md).  
+**Status:** Major revision in progress; reduction-screen and scalar-control results analyzed. See [reduction screen results](../validation/reduction_screen_results.md) and [consultation assessment](CONSULTATION_ASSESSMENT.md).  
 **Read first:** this document, then [working log](WORK_LOG.md), then relevant validation protocols/results. The repository code, raw local artifacts and verified numerical tables take precedence over this summary.
 
 ## 0. Continuation protocol for every relevant chat
@@ -78,3 +78,7 @@ Latest completed run: `python -m experiments.mdeq_mrbi_rf --device cuda --batch 
 ## Latest work unit: reduction screen implemented
 
 See [protocol](../validation/reduction_screen_protocol.md). Added paired affine/cubic diagnostics, MDEQ scalar feedback control and dense screening. Commands: python -m pytest tests/test_reduction_screen.py -q; python -m experiments.mdeq_reduction_screen --device cuda; python -m experiments.dense_reduction_screen. No results yet. Fixed-C loss gap only; operator-moment analysis deferred. Next: inspect both output directories and decide whether a dense matched-budget trial is justified.
+
+## Latest results: reduction screen completed
+
+See [results](../validation/reduction_screen_results.md). MDEQ scalar beta .554562; RFI 14.07% lower pooled residual at 10 calls on train-dev (504/512 wins), no accuracy/latency superiority; matched local stronger overall. Smooth breast cancer tanh loss-gap slope ~3.98, median absolute relative gap ~1.4%, p90 6.8–8.6%; MDEQ slopes ~1.9–2.3 at tested smaller scales despite larger even/odd indices and smaller relative gaps. MNIST radius2.8 calibration coverage 52/640, all maps fail gate, no screen. Next proposed: one matched-budget dense breast-cancer multi-vs-RMS trial, plus normal-equation/operator-gap diagnostic. No new code/run in this results work unit; no editorial contact. Preserve negative results and avoid treating fixed-C gaps as solver improvements.

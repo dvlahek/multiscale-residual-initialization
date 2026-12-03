@@ -23,3 +23,10 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-03 — Mechanistic screen implementation
 
 - Source HEAD 2fb797fa122edc0eddd275698c36d97248e5d8a4. Implemented paired-scale loss diagnostics, affine/cubic tests, frozen MDEQ scalar beta and unit Picard controls, representative dense tanh screen. Protocol: validation/reduction_screen_protocol.md. No GPU or dense dataset run performed here. No new parameter search, no independent test, no AE contact. Await user outputs.
+
+## 2026-12-03 — Reduction screen results
+
+- Source HEAD 774534e04ed3d52a101c82234efb07429d3b5c5f. Directly inspected uploaded novi.zip; results and QC in validation/reduction_screen_results.md.
+- RFI beats fitted scalar beta at 8/10/20 on development; at10 pooled reduction14.07%, 504/512 wins, mixed downstream accuracy, local control still stronger.
+- Dense smooth tanh exhibits near-fourth-order fixed-C gap scaling; MDEQ does not at sampled radii. MNIST Extreme reference coverage fails across all seeds. No new multiscale performance claim.
+- Proposed next: matched-budget breast-cancer dense trial and operator-gap analysis, not further indiscriminate tuning. No new execution or editor contact.
