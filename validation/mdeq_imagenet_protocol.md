@@ -1,0 +1,17 @@
+# ImageNet preflight and evaluation protocol
+
+User-reported preflight: checkpoint SHA-256 5894904aebc1a9fef4123b58432f176475945b84783bb77a98e5bc5464e232b9; strict load after four post-fusion weight-normalization alignments; 188,160 latent coordinates; branch shapes (32,56,56), (64,28,28), (128,14,14), (256,7,7); logits [1,1000]; zero replay discrepancy; 26 solver map calls and one independent check. Relative residual 0.074571572 on synthetic input; no accuracy evaluated. Two checkpoint-layout tests passed locally on the user's GPU workstation. The synthetic preflight establishes internal forward-path agreement, not faithful reproduction of published accuracy.
+
+Use official ILSVRC2012 validation images and devkit. torchvision ImageNet can prepare the archives, or use an already prepared dataset with meta.bin. Original TorchDEQ uses DALI MXNet records; torchvision preprocessing is an adaptation. Verify a baseline on a fixed random 1,000-image cohort before fitting or evaluating initializers. Upstream README at pinned revision reports 75.7% ImageNet top-1; the deliberately broad 65–85% sanity gate is not proof of exact reproduction or label ordering. Review actual baseline results before proceeding. The first real-image batch must reproduce model.forward logits. A full baseline or a verified original class mapping remains desirable.
+
+The official 50,000 validation images are deterministically split: permutation positions 0:1000 baseline, 1000:1256 optional calibration, 2000:3000 held-out evaluation. Prefer fitting on a separate official train subset when available (--fit-split train); otherwise use the 256 reserved validation calibration examples (no labels used in fitting). In the latter case the official validation set is no longer wholly untouched; report results as held-out validation subset, not full official benchmark or independent official test. Do not mix protocols or select on the held-out results.
+
+The candidate architecture, ridge 0.01 and fixed solver damping remain those used for CIFAR. Fit new coefficients on ImageNet, not transfer CIFAR weights. Reference Broyden cap 120, valid relative residual <=1e-3, minimum 80% coverage in all three fitting passes before evaluation. Include all three fitting costs. If gate fails, report it and diagnose using fitting data only. Compare six initializers, including capacity-matched local and static cross controls, on identical total budgets 10,20,27 with both upstream fixed-point iteration and guarded Anderson05. One final independent residual evaluation is charged. Primary comparison budget 10 Anderson05, feedback_cross versus learned2 and matched_local. Report both regardless of outcome, paired bootstrap and multiplicity-adjusted inference; report top1/top5 and timing descriptively. A separate ImageNet checkpoint of the same model family tests scale and dataset generalization, not entirely independent architecture generalization. No published neural-solver comparison yet.
+
+Run baseline first:
+    python -m experiments.mdeq_imagenet --stage baseline --data "E:/datasets/imagenet" --device cuda --batch 2
+
+Only after inspecting baseline:
+    python -m experiments.mdeq_imagenet --stage experiment --data "E:/datasets/imagenet" --device cuda --batch 2 --fit-split val
+
+Use --fit-split train if the official training archive/data is available. The program does not download data. Source has not been executed against the real ImageNet dataset here.
