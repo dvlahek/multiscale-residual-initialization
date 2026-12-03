@@ -121,3 +121,7 @@ Read [SECOND_CONSULTATION_CLOSURE.md](SECOND_CONSULTATION_CLOSURE.md) first for 
 ## Reviewer closure matrix
 
 See [REVIEWER_CLOSURE_MATRIX.md](REVIEWER_CLOSURE_MATRIX.md) for original-state/reviewer/new-evidence comparison and evidence-readiness scores (not acceptance odds). Scientific evidence is largely available; original objective/multiscale contribution and novelty remain material risks. Next build manuscript and actual response. No new experiments or editor contact.
+
+## Source-level MRBI–RFI continuity
+
+See [MRBI_RFI_CONTINUITY.md](MRBI_RFI_CONTINUITY.md). Original Newton-correction motivation and original related-work compatibility with learned initializers, plus exact nesting in NEW residual-observation family, support extension framing, not algorithmic equivalence. Direct Gaussian1.6 weight-grid comparison exists, all five fits eligible: historical hybrid66.25%, static93.75%, feedback95%. No further runs, no fabricated combined method, no title approval or editorial contact. Continue actual manuscript.
