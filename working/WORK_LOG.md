@@ -93,3 +93,7 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-03 — Stage 2 manuscript exhibits and results
 
 - Source HEAD e2f9cf0d77c140731908166cd6a2427c3c009531. Local-only stage2 package compiled in clean/blue form (10 pages each), six tables and fixed-cohort budget plot regenerated from frozen outputs. Added verified Numerical Algorithms 2026 citation, abstract-only claims. All weight-init conditions and calibration coverage reported. Original front matter/related work/conclusion remain provisional; no final manuscript or editor contact. Next Stage3 narrative/literature and response.
+
+## 2026-12-03 — Author writing style requirement
+
+- Source HEAD 16f7bfe4e44c3207e45ed8c14e1ce45d55c35e3d. Read author's TNNLS PDF and Wikipedia language guidance. Applied style pass to all current revised prose and table notes, verified equations/table bodies unchanged and matching 11-page clean/marked builds. Full Numerical Algorithms PDF now checked for scalar citation. Added working/WRITING_STYLE.md as binding project rule. Local package only; no manuscript committed. No new runs or editor contact.
