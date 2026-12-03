@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-03  
 **Research source HEAD before this checkpoint:** `47d72583c5e0a6af96e7c0213410a66415e42c38`  
-**Status:** Major revision in progress; dense trial completed and prespecified multiscale gate failed. Exploratory multiscale performance search closed. Focus direct reviewer closure. See [reduction screen results](../validation/reduction_screen_results.md) and [consultation assessment](CONSULTATION_ASSESSMENT.md).  
+**Status:** Major revision in progress; reviewer-directed tests A/B completed, second independent consultation assessed. Recommend experimental freeze and manuscript reconstruction. See [reduction screen results](../validation/reduction_screen_results.md) and [consultation assessment](CONSULTATION_ASSESSMENT.md).  
 **Read first:** this document, then [working log](WORK_LOG.md), then relevant validation protocols/results. The repository code, raw local artifacts and verified numerical tables take precedence over this summary.
 
 ## 0. Continuation protocol for every relevant chat
@@ -109,3 +109,7 @@ See [CLAIM_EVIDENCE.md](CLAIM_EVIDENCE.md) for positive results, claim limits an
 ## Latest results — reviewer-directed tests completed
 
 [Results](../validation/reviewer_closure_results.md): 40,704 rows directly inspected from novadva.zip. Frozen CIFAR512 scalar confirmation passes both primary contrasts: cross -12.78%, local -13.04% residual vs beta, Holm significant. Clean8 cross +4.49pp accuracy vs zero, secondary; no accuracy superiority vs learned or beta, all clean20 predictions identical. Historical v1/v1.1 base/hybrid lose aggregate success to matched-F and F+J multistart in Gaussian1.6/GOE1.0, complete cost audit; no general historical superiority. R2.3 representative direct test complete. Next reviewer closure matrix, theory and training-in-loop decision; await Claude analysis. No further multiscale or scalar tuning.
+
+## Latest decision — second consultation and proposed experimental freeze
+
+Read [SECOND_CONSULTATION_CLOSURE.md](SECOND_CONSULTATION_CLOSURE.md) first for current plan, superseding pending-test and exploratory proposals above. Both A/B completed; A passes both structured-vs-scalar comparisons; B favors multistart over historical MRBI. Recommend no further new experiments, narrow scope to frozen pretrained inference, two compact mathematical propositions, corrected original MRBI plus distinct RFI extension. Proposed revised title pending author approval. Next assemble verified total-cost tables and same-cohort budget curves, check original manuscript claims and primary literature, reconstruct 12-page regular paper and point-by-point response. No manuscript editing, editorial contact, or new experiment in this work unit.

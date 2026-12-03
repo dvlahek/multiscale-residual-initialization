@@ -64,3 +64,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 
 - Source HEAD 81262e72ea925220eef0d075b981c127d433d3d9. Read novadva.zip directly; validated all 40,704 rows. Both scalar primary comparisons passed on new CIFAR512; secondary clean8 accuracy +4.49pp vs zero. Historical multistart beats both original and corrected base/hybrid under representative matched-F and F+J caps; negative result retained. See validation/reviewer_closure_results.md.
 - Direct R2.3 comparison and independent scalar confirmation complete. Next reviewer closure and compact theory/training-gap decision; no new experiment or editorial contact. Await Claude's second consultation.
+
+## 2026-12-03 — Second independent consultation assessed
+
+- Source HEAD c94d2c44cee2c5339106b638e328c34379721e33. Read complete second consultation and applied its decision rules to completed A/B results. Both A contrasts pass; B negative for historical MRBI. Recommend freezing new experiments, preserving original scientific question, correcting theory and introducing clearly distinct RFI extension.
+- Added working/SECOND_CONSULTATION_CLOSURE.md: corrected affine assumptions, finite-sample and ridge caveats, no causal overstatement from B, no historical optimizer equivalence, manuscript execution sequence and risks. Proposed title and editorial note await author decision. No new experiments or edits to manuscript; no editor contacted.
