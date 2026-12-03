@@ -73,3 +73,7 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-03 — MRBI improvement framing
 
 - Source HEAD 4fbfec122b6149cebda57f23ae682cff626e42e6. Owner proposes RFI as an improvement component of the MRBI framework. Record distinction between original optimizer and evaluated calibrated extension; no untested combined pipeline or multiscale superiority claim. No new runs, title decision, manuscript edit or editorial contact. Continue manuscript assembly.
+
+## 2026-12-03 — Reviewer closure matrix
+
+- Source HEAD 652618f631d413347322e7e4cb55254734f5a085. Reopened original LaTeX, decision letter and key validation reports; consolidated original issues, new evidence, subjective readiness ratings and remaining work in working/REVIEWER_CLOSURE_MATRIX.md. No raw-data re-audit or manuscript edits in this work unit. No experiments or editorial contact. Continue manuscript assembly.

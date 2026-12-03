@@ -117,3 +117,7 @@ Read [SECOND_CONSULTATION_CLOSURE.md](SECOND_CONSULTATION_CLOSURE.md) first for 
 ## Author direction — MRBI framework with residual-feedback improvement
 
 2026-12-03: Owner proposes presenting RFI as an improvement component within the MRBI research framework, rather than a replacement paper/method narrative. Adopt as manuscript framing, subject to precise claims: original/corrected online MRBI remains separately defined and audited; RFI is a distinct offline-calibrated two-map initialization extension motivated by residual observations. It is the zero-scale member of the new calibration family, not a limit of the original optimizer. Do not depict untested sequential MRBI+RFI execution, claim a combined algorithm was evaluated, or attribute RFI gains to multiscale probing. Positive results belong to evaluated RFI arms; negative scale and historical multistart findings remain visible. No new experiments. Proposed title still open. No advance editorial contact planned at present; manuscript category may need administrative clarification. No message sent. Next: manuscript/exhibit assembly and point-by-point response.
+
+## Reviewer closure matrix
+
+See [REVIEWER_CLOSURE_MATRIX.md](REVIEWER_CLOSURE_MATRIX.md) for original-state/reviewer/new-evidence comparison and evidence-readiness scores (not acceptance odds). Scientific evidence is largely available; original objective/multiscale contribution and novelty remain material risks. Next build manuscript and actual response. No new experiments or editor contact.
