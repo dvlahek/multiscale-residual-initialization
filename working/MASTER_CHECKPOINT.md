@@ -98,3 +98,7 @@ User reported three original tests passed (2.95 s), then config serialization fa
 ## Latest results — dense trial complete, exploratory multiscale search closed
 
 See [dense results](../validation/dense_mrbi_reduction_results.md). All 11,520 evaluation rows, five fits, 40 moment rows, 640 reference rows inspected directly; operator hash matches. Primary multi vs RMS at80: -0.3125pp success and -.044444 log10 residual gain, both fail. RFI at40 64.06% vs zero11.09%, learned2 47.34%, beta48.75% on development. Paired moment slopes ~3.54/3.85 but operator relative/absolute slopes ~2.51/2.36, so no numerical fourth-order operator claim. No further multiscale tuning or confirmation. Next: review-closure matrix, independent scalar baseline confirmation, check original cost-matched multistart evidence, resolve R1 training gap and compact theory/literature/12-page revision. No new experiment launched here.
+
+## Current claim discipline
+
+See [CLAIM_EVIDENCE.md](CLAIM_EVIDENCE.md) for positive results, claim limits and reviewer-driven priorities. Full MRBI-RF multi improves several baseline outcomes in dense development but does not beat RMS or nominal RFI at the tightest budget. Do not equate the extension with historical MRBI or claim multiscale-specific benefit. No new experiment initiated; next reviewer closure.

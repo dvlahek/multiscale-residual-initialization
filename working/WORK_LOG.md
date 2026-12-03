@@ -51,3 +51,7 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 - Source HEAD 55d34cca1ef670f370348e42362f5793a7dfc509. Directly inspected six uploaded artifacts; results in validation/dense_mrbi_reduction_results.md. 11,520 rows, all budgets valid, all seeds eligible, operator SHA matches.
 - Primary multi vs RMS gate fails both thresholds at80: -.3125pp, -.044444 log10 gain. RFI at40 +52.97pp vs zero and +16.72pp vs learned2, development only. Operator-gap slopes not fourth order at tested scales despite near-fourth-order moment/earlier loss behavior.
 - Stop multiscale performance search; follow REVISION_SCOPE. Prioritize direct reviewer closure and manuscript. No new run or editorial contact.
+
+## 2026-12-03 — Positive evidence and acceptance risk assessment
+
+- Source HEAD b8ac4e4f25e32bfee97830e05dc6c6d2e281f3f3. Reopened dense, ImageNet, HyperDEQ and time-to-target validation reports. Consolidated supported positive claims and their limits in working/CLAIM_EVIDENCE.md. Dense multi beats zero and static learned2 but fails primary RMS contrast; RFI evidence stronger. Acceptance remains uncertain, especially significance and continuity of MRBI. No further multiscale search, no new run or editorial contact.
