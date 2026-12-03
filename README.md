@@ -24,3 +24,7 @@ The current tests verify the original source digest, continuation schedule, Gaus
 ## Experimental status
 
 The geometric correction is a research prototype, not a validated replacement for the original detector. Historical experiment provenance and end-to-end computational comparisons remain open. See [residual geometry](theory/residual_geometry.md) for the formulation and [validation status](validation/status.md) for the experimental record.
+
+## Temporary TPAMI revision handoff
+
+For every article-related work session, begin with [MASTER_CHECKPOINT](working/MASTER_CHECKPOINT.md) and [WORK_LOG](working/WORK_LOG.md), then inspect the relevant validation evidence. Update the checkpoint and append a log entry after each substantive work unit; commit to main without Actions. These temporary records are intended for removal from the final publication release. They do not contain the manuscript or reviewer correspondence. The older experimental-status paragraph above describes the initial prototype; consult the checkpoint for current results.

@@ -1,0 +1,76 @@
+# MASTER CHECKPOINT — TPAML / TPAMI revision
+
+**Last updated:** 2026-12-03  
+**Research source HEAD before this checkpoint:** `484d15aa70060a9677c0ad8e2ea19cbc42c15a09`  
+**Status:** Major revision in progress; MRBI-RF development finished; independent scientific recommendation from Claude pending (user will supply it).  
+**Read first:** this document, then [working log](WORK_LOG.md), then relevant validation protocols/results. The repository code, raw local artifacts and verified numerical tables take precedence over this summary.
+
+## 0. Continuation protocol for every relevant chat
+
+The owner explicitly requests a persistent checkpoint after every conversation/task that materially advances this article. At the beginning of a new TPAML chat, inspect current main HEAD, read this file and the latest WORK_LOG entry, and inspect referenced source files/results as needed. Do not rely solely on memory. At the end of each substantive turn or work unit, update this checkpoint if current state changes, append a dated log entry recording exact evidence, decisions, open issues and next action, and commit to main using an expected-HEAD check. A chat may end without warning: checkpoint at the end of each relevant work unit rather than waiting for a session-end signal. For code, include paths and commit references; for experiments include cohort, budget, controls, outcome, limitations, and whether outputs were actually read. For routine discussion without a changed decision, no duplicate entry is necessary. No GitHub Actions. No automated destructive cleanup. Do not claim execution or numerical verification unless performed. If repository access fails, disclose and provide a handoff for later commit.
+
+These are temporary private-repository working records. The owner intends to remove them from the final release. Removing tracked files does not remove prior Git history; any history rewrite or release sanitization requires explicit later authorization. Do not store reviewer correspondence, private submission URLs, unpublished manuscript text, credentials, personal data or raw model weights in these logs. The original reviewer reports and manuscript are supplied separately by the owner when needed.
+
+## 1. Article and review obligations
+
+Original title: *Initialization as Inference Design in Implicit Equilibrium Models via Multiscale Residual Localization*. TPAMI-2026-04-1433; Major Revision received 2026-12-01; official due date 2027-01-30; working target 2026-12-15. Original submission mistakenly marked Survey; intended regular research paper, clarify with editorial office. Editor asks 12 pages including refs, biographies/photos; clean PDF and separate point-by-point response; optional marked copy separately. Original manuscript ~16 pages. Do not upload unpublished manuscript/reviewer text to GitHub. User has a separate Claude consultation brief and original reports in chat attachments; Claude's response has not yet been received.
+
+Review issues (paraphrases, not verbatim):
+- R1: unreliable standalone MRBI; hybrid fallback confound; limited downstream accuracy gain; trained large DEQ evaluation; local theory not global guarantee; inconsistent full runtime/NFE; paper type/page limit. Significance rating Fair.
+- R2: Gaussian Hadamard detector measures smoothed Jacobian diagonal, not smallest singular value; scalar full-gradient proof does not justify vector implementation; account for all maps/Jacobians/SVD/attempts and matched budget restarts; distinguish from Neural Deep Equilibrium Solvers and IGNN-Solver; compare representative weight initialization statistics. Significance rating Good.
+- AE: core objective, downstream task, complete cost, type/length.
+- Reviewer 2 asks for conceptual comparison with IGNN-Solver, not explicitly a full IGNN experiment. An architecture-transfer experiment remains optional but useful. R1's request about training applicability is only partially addressed by frozen pretrained evaluation; do not imply training improvement.
+
+## 2. Mathematical facts and method boundaries
+
+Use F(z;x)=z-f_theta(z,x), r=-F. Historical MRBI uses Gaussian smoothing and Hadamard probing, L-BFGS-B, continuation, acceptance and hybrid fallback. Stein: E[F(z+a u) odot u]/a = E[diag J_F(z+a u)] for standard normal u and suitable regularity. Not a sigma_min estimate. Example [[1,1],[1,1+eps]] has large diagonal but near-singularity. Full outer-product expectation E[F(z+a u)u^T]/a estimates smoothed Jacobian; finite-rank probes cannot certify sigma_min. Historical continuation bug in final original code uses final_sigma/final refinement every stage; corrected v1.1 separate, original snapshot retained, historical provenance not assumed.
+
+RFI (residual feedback initialization): h=f(0,x), zhat=A h+b, r=f(zhat,x)-zhat, z0=zhat+C r. Frozen backbone, two map calls, zero-intercept C trained from reference correction delta=z_ref-zhat using structured ridge. Channel-wise branch operator with local or cross-resolution features. Cross-scale superiority not established over matched local context. RFI is an empirically supported learned extension of the broader research question, not the historical Gaussian MRBI optimizer.
+
+A-MRBI: augment RFI fit with normalized inverse-action secant penalty gamma||C y-u||^2; gamma=0 reproduces RFI. Central secants of F, not f-z. For locally Lipschitz J, e_new=(I-CJ)e+O(||C||||e||^2); sampled inverse action is not a full inverse, norm bound, or contraction certificate.
+
+Equilibrium path: delta=z*-zhat, S_a=[F(zhat+a delta)-F(zhat)]/a. Exact root gives S_1=r, approximate root gives S_1=r+F(z_ref). Integral Jacobian identity r=(integral_0^1 J_F(zhat+t delta)dt)delta; if invertible delta=Jbar^{-1}r. Lipschitz J bound ||r-S_a|| <= L(1-a)||delta||^2/2 for exact root, plus ||F(z_ref)|| for approximate root. This is standard calculus, not by itself novel.
+
+MRBI-RF: actual perturbed-state pairs p=zhat +/- a u, (f(p)-p,z_ref-p), one nominal + six extra observations; same two-call online RFI update. Affine F and zero-mean isotropic unit covariance: E||E_C(z+a u)||^2=||E_C(z)||^2+a^2||I-CJ_F||_F^2; general covariance trace(K Sigma K^T). With matched second moment, multiscale and single-scale expected objective identical in affine case. Nonlinear Taylor cross terms matter. Normalized and branch-aligned probes are not standard Gaussians. No global root/basin guarantee. Mathematical linkage is substantive motivation, not proof of algorithmic equivalence or novelty.
+
+## 3. Verified research progression and evidence map
+
+All figures below summarize previously reported/recorded experiments; consult linked validation files and local CSV/config/weights for exact definitions and provenance. Do not treat development results as independent test results.
+
+| Stage | Key outcome / source |
+|---|---|
+| Original archive and v1.1 correction | `2b3c50b`, `162b2dd`, `1a59078`; [theory](../theory/residual_geometry.md) |
+| Matched-budget/cheap geometry/adaptive restart | `40598cc`, `45ba158`, `72d92ce`; negative. |
+| Trained dense MNIST DEQ | `6429376`, `0c2dae4`; 97.9% test accuracy, easy convergence; no demonstrated initializer advantage. |
+| Historical total cost | [results](../validation/historical_cost_results.md); zero mean 23.5 total F / .805 ms, v1 4968.45 /197.16 ms, v1.1 8623.09 /341.26 ms; same success/accuracy, final solver nfev alone misleading. |
+| MDEQ CIFAR reference | Official TorchDEQ pinned `4f6bd5fa66dd991cad74fcc847c88061764cf8db`; official CIFAR 95.020% full test reproduced; [reference](../validation/mdeq_reference.md). |
+| Learned static/geometry/history | `293ec79`, `d88fd18`, `bd86a1c`, `385a418`; apparent history benefit almost entirely due to upstream Anderson returning F(X) rather than evaluated X. Use controlled fixed05 strong baseline. |
+| RFI confirmation | `35e96ba`; 1000 official CIFAR test inputs, budget10 cross residual .055929 vs learned2 .063573 (-12.02%), matched local .055879 (no superiority). At 8 calls accuracy94.5% vs zero91.6%; at larger budgets comparable. |
+| Time to target | [results](../validation/mdeq_target_results.md); 256 disjoint official test, 3 repeats, Anderson .01 target cross vs zero NFE -10.50%, latency -9.04% (CI5.31–12.43% reduction); no time superiority vs strong learned/local controls; identical predictions. |
+| ImageNet | [results](../validation/mdeq_imagenet_results.md); 1000 disjoint validation images; cross vs learned2 Anderson10 residual -7.60%, matched local equivalent. Anderson10 accuracy67.9 vs zero53.7, BUT original fixed-point zero already70.7, cross72.2. No cell success at rel1e-3. Calibration from separate validation subset, not training archive. |
+| HyperDEQ comparison | [results](../validation/mdeq_hyper_confirm_results.md); paper-inspired adaptation (not official implementation), frozen 4000-step variant; 1000 new official CIFAR test images, cross vs adapted residual -34.12%, vs conv initializer -22.16% at budget10, no accuracy/time superiority. |
+| Weight initialization | [results](../validation/weight_initialization_results.md); 5 seeds, Gaussian/orthogonal/GOE, scales .3/.7/1/1.6. Historical base never improves aggregate success across 12 conditions, large overhead. Eligible 1696 cells zero88.56%, learned2 95.52%, feedback95.99%; seven failed fit cells all GOE, no universal superiority. |
+| Isotropic A-MRBI | [results](../validation/mdeq_amrbi_isotropic_results.md); 13,056 dev rows, no gain vs RFI. |
+| Aligned A-MRBI | [results](../validation/mdeq_amrbi_aligned_results.md); 22,272 dev rows; aligned multi .0176% worse than RFI at budget10, negligible. |
+| Online refinement | [results](../validation/mdeq_mrbi_online_results.md); 4,224 dev rows, gate activated 0/128; overhead/restart worsens RFI by32.05% at20, forced multi worse265.87%. |
+| Stress/low data | [results](../validation/mdeq_amrbi_robust_results.md); 512+512 disjoint official test images; clean noninferiority passes 1% margin, degraded multi .0808% worse than RFI, local better. Inverse-action error improves .156% aligned/.339% isotropic vs RFI, single matches or beats multi. 32 calibration images enough for similar average degraded residual for RFI too. |
+| Path secants | [results](../validation/mdeq_amrbi_path_results.md); 10,752 dev rows, best multi .0344% worse vs RFI, endpoint essentially identical. |
+| MRBI-RF | [results](../validation/mdeq_mrbi_rf_results.md), `484d15a`; 21,504 dev rows; primary aligned multi at8 worsens3.94%; isotropic multi improves .97% but single middle improves1.58%, matched local improves4.03%. No multiscale-specific benefit; at32/256 augmentation worse. |
+
+## 4. Current scientific decision
+
+User insists on preserving MRBI as central idea and integrating RFI as a genuine extension, not simply relabeling it. Need satisfy reviewers, not force a positive outcome. Current evidence supports RFI; it does not support a practical incremental benefit of explicit multiscale perturbations. Clean noninferiority does not establish necessity or equality across all metrics. All negative results retained. Multiple stop rules failed, so pause additional geometry parameter searches until independent recommendation. Potentially useful direction: mathematically characterize when multiscale observations reduce to an efficient residual correction, with a nontrivial theorem or testable prediction. Do not claim a new theorem from a standard identity alone; verify novelty against learned initializers, inverse-action/preconditioning, multisecant/quasi-Newton and related work. Consider whether substantial method change requires editorial clarification. No final title/abstract/contribution decision yet.
+
+## 5. Next actions (ordered)
+
+1. User supplies Claude's analysis of original paper, actual reviews, and brief. Critically compare recommendations to code/evidence; identify genuinely new mechanism or theory rather than another tuning sweep.
+2. Decide defensible MRBI/RFI integration, or explicitly separate them if evidence demands. Design at most targeted, prespecified decisive experiments if warranted.
+3. IGNN-Solver distinction and optional graph-domain evaluation. Official repository landrarwolf/IGNN-Solver; old dependency versions may conflict with local Python3.13. Avoid transductive leakage. No graph experiment done yet.
+4. Address all reviewer comments explicitly, including corrected vector theory and full computational accounting. Check whether trained model inference adequately addresses R1; no training improvement claim.
+5. Rebuild regular paper <=12 pages, with clean source/PDF, supplementary detail and point-by-point response. Manuscript and reviewer responses stay off GitHub unless owner explicitly changes instruction.
+
+## 6. Execution environment and artifact recovery
+
+Private repository `dvlahek/multiscale-residual-initialization`, main. Windows clone `E:\JOB\Develope\multiscale-residual-initialization\multiscale-residual-initialization`; sibling `../torchdeq-reference` pinned above. Local Python3.13.7, PyTorch2.13.0+cu130, RTX5070 Ti Laptop GPU 12GB, CUDA13.0. User runs GPU experiments locally and sends config/CSV/weights; never assume access to local disk. Checkpoints in Downloads mdeq_cifar.pth / mdeq_imagenet.pth; frozen hashes and cohort IDs in validation protocols. ImageNet val+devkit E:/datasets/imagenet. No Actions. Code and validation summaries in GitHub; raw artifacts local. Before reruns preserve output folders; verify hashes; no overlap of calibration/development/test IDs. Use frozen weights for independent confirmations, not repeated tuning on official test cohorts. Check current repository HEAD before any write.
+
+Latest completed run: `python -m experiments.mdeq_mrbi_rf --device cuda --batch 8`, outputs/mdeq_mrbi_rf_dev, config.json, fit.csv, eval_8.csv, eval_32.csv, eval_256.csv, mrbi_rf.pt. Results recorded in linked validation note. No new run currently requested. Claude recommendation is external; do not pretend to have it or promise background processing.
