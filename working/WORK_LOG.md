@@ -19,3 +19,7 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 - Main recommendation: GSRR family, nominal RFI as zero-scale member; MRBI as scientific origin and reduction question. User preference to keep MRBI central remains; name and editorial strategy undecided.
 - Corrected several technical points: normalized probes are not Gaussian for Stein; C^4 alone does not justify sixth-order remainder; affine result extends to approximate roots; finite-sample scale assignment need not cancel; even curvature misses odd nonlinearities; old CSV does not store individual +/- probes. Added normal-equation operator perturbation bound as a mathematical target.
 - Proposed minimal diagnostic: affine/cubic unit tests, even and odd curvature plus direct matched-moment gaps on calibration data, dense nonlinear regimes, beta-I baseline. No code/run launched, no editor contacted, no external novelty verification. See [assessment](CONSULTATION_ASSESSMENT.md).
+
+## 2026-12-03 — Mechanistic screen implementation
+
+- Source HEAD 2fb797fa122edc0eddd275698c36d97248e5d8a4. Implemented paired-scale loss diagnostics, affine/cubic tests, frozen MDEQ scalar beta and unit Picard controls, representative dense tanh screen. Protocol: validation/reduction_screen_protocol.md. No GPU or dense dataset run performed here. No new parameter search, no independent test, no AE contact. Await user outputs.
