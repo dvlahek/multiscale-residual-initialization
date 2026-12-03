@@ -89,3 +89,7 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-03 — Blue revision marking
 
 - Source HEAD 0e6887d0ad9a6501701d3c303cd1ca3754b35969. Author requests all revisions blue; delivered local clean and marked stage1 source/PDF pair, verified matching text and colors. Record cumulative marking rule for next stages. No scientific change, manuscript committed, new experiment or editor contact.
+
+## 2026-12-03 — Stage 2 manuscript exhibits and results
+
+- Source HEAD e2f9cf0d77c140731908166cd6a2427c3c009531. Local-only stage2 package compiled in clean/blue form (10 pages each), six tables and fixed-cohort budget plot regenerated from frozen outputs. Added verified Numerical Algorithms 2026 citation, abstract-only claims. All weight-init conditions and calibration coverage reported. Original front matter/related work/conclusion remain provisional; no final manuscript or editor contact. Next Stage3 narrative/literature and response.
