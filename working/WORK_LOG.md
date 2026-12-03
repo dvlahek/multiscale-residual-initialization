@@ -45,3 +45,9 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-03 — Dense startup serialization fix
 
 - Source HEAD 0b12e91cfe9b030f8ca3a39deb864aeab3518ca8. User observed 3 passing tests, then JSON TypeError for NumPy int64 before calibration. Patched excluded/reserve ID serialization and added regression test. No protocol change; updated tests not executed here. Await rerun.
+
+## 2026-12-03 — Dense trial completed; close exploratory multiscale search
+
+- Source HEAD 55d34cca1ef670f370348e42362f5793a7dfc509. Directly inspected six uploaded artifacts; results in validation/dense_mrbi_reduction_results.md. 11,520 rows, all budgets valid, all seeds eligible, operator SHA matches.
+- Primary multi vs RMS gate fails both thresholds at80: -.3125pp, -.044444 log10 gain. RFI at40 +52.97pp vs zero and +16.72pp vs learned2, development only. Operator-gap slopes not fourth order at tested scales despite near-fourth-order moment/earlier loss behavior.
+- Stop multiscale performance search; follow REVISION_SCOPE. Prioritize direct reviewer closure and manuscript. No new run or editorial contact.

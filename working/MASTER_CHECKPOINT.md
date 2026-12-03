@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-03  
 **Research source HEAD before this checkpoint:** `47d72583c5e0a6af96e7c0213410a66415e42c38`  
-**Status:** Major revision in progress; dense matched-budget/operator reduction trial implemented, awaiting local results. Reduction-screen and scalar-control results analyzed. See [reduction screen results](../validation/reduction_screen_results.md) and [consultation assessment](CONSULTATION_ASSESSMENT.md).  
+**Status:** Major revision in progress; dense trial completed and prespecified multiscale gate failed. Exploratory multiscale performance search closed. Focus direct reviewer closure. See [reduction screen results](../validation/reduction_screen_results.md) and [consultation assessment](CONSULTATION_ASSESSMENT.md).  
 **Read first:** this document, then [working log](WORK_LOG.md), then relevant validation protocols/results. The repository code, raw local artifacts and verified numerical tables take precedence over this summary.
 
 ## 0. Continuation protocol for every relevant chat
@@ -94,3 +94,7 @@ Owner explicitly directs us to avoid scope divergence and focus on acceptance of
 ## Dense trial startup fix
 
 User reported three original tests passed (2.95 s), then config serialization failed before numerical execution: NumPy int64 in excluded_previous_ids/reserve_ids. Convert both sets to sorted native int lists; add regression test. No split, model, solver, budget or gate changed. Rerun after pull; use a fresh output directory if needed. No numerical results yet.
+
+## Latest results — dense trial complete, exploratory multiscale search closed
+
+See [dense results](../validation/dense_mrbi_reduction_results.md). All 11,520 evaluation rows, five fits, 40 moment rows, 640 reference rows inspected directly; operator hash matches. Primary multi vs RMS at80: -0.3125pp success and -.044444 log10 residual gain, both fail. RFI at40 64.06% vs zero11.09%, learned2 47.34%, beta48.75% on development. Paired moment slopes ~3.54/3.85 but operator relative/absolute slopes ~2.51/2.36, so no numerical fourth-order operator claim. No further multiscale tuning or confirmation. Next: review-closure matrix, independent scalar baseline confirmation, check original cost-matched multistart evidence, resolve R1 training gap and compact theory/literature/12-page revision. No new experiment launched here.
