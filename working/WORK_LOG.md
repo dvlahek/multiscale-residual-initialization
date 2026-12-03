@@ -35,3 +35,9 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 
 - Source HEAD ed4db3a6e15667395ea9a057cd851244f1fb9dde. Added experiments/dense_mrbi_reduction.py, tests/test_dense_mrbi_reduction.py and validation/dense_mrbi_reduction_protocol.md. Matched observation counts and separate weighted paired operator diagnostic, all online maps capped and reference diagnostics accounted separately.
 - Primary budget80 multi vs RMS, two predefined practical thresholds. New development inputs, old screened map seeds. No independent confirmation or execution yet. Next inspect outputs; stop if gate fails.
+
+## 2026-12-03 — Scope tightened to original TPAMI revision
+
+- Source HEAD eaf80358e8f31bc70d38a0d1f3db6c1a3dc14a7e. Owner emphasized acceptance of the existing manuscript rather than a new paper. Re-read original reviewer reports and mapped requirements to completed evidence and remaining gaps.
+- Added working/REVISION_SCOPE.md, updated master checkpoint. Finish current dense experiment; no new open-ended geometry search. Prioritize direct reviewer responses, concise theory correction, full cost accounting, accurate claims, literature distinction and 12-page revision.
+- No new experiments, manuscript edits, editorial contact, or deletion in this work unit.

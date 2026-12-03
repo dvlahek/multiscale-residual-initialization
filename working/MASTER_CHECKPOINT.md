@@ -86,3 +86,7 @@ See [results](../validation/reduction_screen_results.md). MDEQ scalar beta .5545
 ## Latest work unit: dense MRBI reduction trial implemented
 
 [Protocol](../validation/dense_mrbi_reduction_protocol.md). Same screened Gaussian 1.6 maps, new disjoint development inputs, matched 12-probe multi/RMS arms, paired normal-moment/operator diagnostics, actual hard-capped derivative-free hybr budgets 40/80/160, root bookkeeping. Primary80 gate >=2pp success and >=.05 log10 residual reduction vs RMS; no new tuning. Run python -m pytest tests/test_dense_mrbi_reduction.py -q and python -m experiments.dense_mrbi_reduction. Return outputs/dense_mrbi_reduction_dev. No execution observed; no manuscript/editor changes.
+
+## Binding revision priority — existing manuscript, not a new paper
+
+Owner explicitly directs us to avoid scope divergence and focus on acceptance of the existing TPAMI revision. Read [REVISION_SCOPE.md](REVISION_SCOPE.md) before proposing further work; it supersedes expansive exploratory plans above. Finish the already implemented dense trial, then reviewer closure and manuscript reconstruction. Additional experiments only when they address a concrete unresolved review objection or confirm a prespecified positive result. No new paper, no unsupported equivalence or superiority claims, no editorial contact without approval. Formal deadline remains 2027-01-30.

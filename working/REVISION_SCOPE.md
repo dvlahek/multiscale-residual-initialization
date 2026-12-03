@@ -1,0 +1,16 @@
+# Revision scope decision — 2026-12-03
+
+Owner direction: strengthen the existing TPAMI major revision, not develop a different paper. Preserve the original scientific question, MRBI and solver-aware initialization; keep manuscript continuity while explicitly correcting unsupported original claims. Do not equate keeping the MRBI framing with proving the old objective or declaring multiscale superiority.
+
+Prioritize actual reviewer requests:
+- R1 standalone objective/fallback: report historical limitations, fair cost comparisons and the residual-feedback extension as an experimentally supported improvement to the broader MRBI research program. Do not conceal that online inference is different and requires offline calibration.
+- R1 downstream and trained DEQ: use existing CIFAR/ImageNet accuracy-vs-budget, time-to-target and trained dense MNIST results. Distinguish frozen trained-model inference from training with the initializer. Training-in-loop not yet addressed; only undertake a small targeted test if clearly needed.
+- R1 theory and R2.1–2: replace unsupported conditioning claim with exact Gaussian diagonal/full outer-product identities, counterexample and precise vector theory. Include a compact matched-moment reduction result if rigorous and relevant. Do not promise global convergence.
+- R1 cost and R2.3: consolidate complete original and revised online/offline accounting, matched-budget comparisons, Jacobian/SVD/attempt counts and limitations. Check that the exact original multistart comparison is adequately answered; do not mark it fully closed merely because newer methods have matched budgets.
+- R2.4: distinguish from Neural DEQ Solvers and IGNN-Solver using verified papers; report HyperDEQ adaptation as adaptation, not official implementation. A graph-domain experiment is optional, not an explicit demand.
+- R2.5: existing weight-initialization experiment satisfies requested numerical comparison, including negative outcomes.
+- AE: clarify regular paper rather than survey, enforce 12 pages including refs/bios/photos, prepare clean PDF and point-by-point response.
+
+Current dense reduction trial already implemented at source commit eaf8035; analyze its outputs when supplied. This is the last planned exploratory geometry trial under this scope; if gate fails, stop further multiscale performance searching. If gate passes, only targeted independent confirmation. No smoothing-homotopy, new learned solver, or unrelated architecture project unless owner explicitly chooses it and it closes a concrete reviewer issue.
+
+Next after dense results: make a point-by-point reviewer closure matrix with exact evidence and manuscript sections, settle concise original-MRBI plus residual-feedback extension presentation, verify missing citations and actual cost/ablation coverage, prioritize scalar feedback confirmation and training gap only if warranted. Preserve positive and negative results; select main tables by reviewer relevance, move supporting detail to supplement where permitted. Do not send editorial correspondence without authorization. Scope change may still require editorial clarification, depending on final framing. No new code/experiment launched or manuscript edited in this work unit.
