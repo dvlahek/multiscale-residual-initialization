@@ -59,3 +59,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-03 — Reviewer-directed validation code
 
 - Source HEAD 6cd2adc5eb6c16796d825faaec287eceee80acbc. Implemented frozen scalar test and original MRBI vs matched total F / joint F+J resource envelope multistart. Protocol validation/reviewer_closure_protocol.md. No new method or tuning. Tests added for actual caps and historical accounting; external execution not yet observed. Prepare updated local Claude package with evidence and original reviewer requirements. No manuscript edit or editor contact.
+
+## 2026-12-03 — Reviewer-directed test results
+
+- Source HEAD 81262e72ea925220eef0d075b981c127d433d3d9. Read novadva.zip directly; validated all 40,704 rows. Both scalar primary comparisons passed on new CIFAR512; secondary clean8 accuracy +4.49pp vs zero. Historical multistart beats both original and corrected base/hybrid under representative matched-F and F+J caps; negative result retained. See validation/reviewer_closure_results.md.
+- Direct R2.3 comparison and independent scalar confirmation complete. Next reviewer closure and compact theory/training-gap decision; no new experiment or editorial contact. Await Claude's second consultation.

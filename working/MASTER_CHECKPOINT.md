@@ -106,3 +106,6 @@ See [CLAIM_EVIDENCE.md](CLAIM_EVIDENCE.md) for positive results, claim limits an
 ## Reviewer-directed validation implemented
 
 [Protocol](../validation/reviewer_closure_protocol.md). Frozen scalar confirmation on fresh official CIFAR512 at positions5536:6048, no refit; direct historical v1/v1.1 base/hybrid vs per-input F-capped and F+J-capped multistart. Commands in protocol. Await two output directories. No new multiscale search; no numerical execution observed yet. User also requests independent Claude review of revised evidence/response coverage, supplied as local consultation package (not committed).
+## Latest results — reviewer-directed tests completed
+
+[Results](../validation/reviewer_closure_results.md): 40,704 rows directly inspected from novadva.zip. Frozen CIFAR512 scalar confirmation passes both primary contrasts: cross -12.78%, local -13.04% residual vs beta, Holm significant. Clean8 cross +4.49pp accuracy vs zero, secondary; no accuracy superiority vs learned or beta, all clean20 predictions identical. Historical v1/v1.1 base/hybrid lose aggregate success to matched-F and F+J multistart in Gaussian1.6/GOE1.0, complete cost audit; no general historical superiority. R2.3 representative direct test complete. Next reviewer closure matrix, theory and training-in-loop decision; await Claude analysis. No further multiscale or scalar tuning.
