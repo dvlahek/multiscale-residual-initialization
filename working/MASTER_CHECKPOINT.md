@@ -90,3 +90,7 @@ See [results](../validation/reduction_screen_results.md). MDEQ scalar beta .5545
 ## Binding revision priority — existing manuscript, not a new paper
 
 Owner explicitly directs us to avoid scope divergence and focus on acceptance of the existing TPAMI revision. Read [REVISION_SCOPE.md](REVISION_SCOPE.md) before proposing further work; it supersedes expansive exploratory plans above. Finish the already implemented dense trial, then reviewer closure and manuscript reconstruction. Additional experiments only when they address a concrete unresolved review objection or confirm a prespecified positive result. No new paper, no unsupported equivalence or superiority claims, no editorial contact without approval. Formal deadline remains 2027-01-30.
+
+## Dense trial startup fix
+
+User reported three original tests passed (2.95 s), then config serialization failed before numerical execution: NumPy int64 in excluded_previous_ids/reserve_ids. Convert both sets to sorted native int lists; add regression test. No split, model, solver, budget or gate changed. Rerun after pull; use a fresh output directory if needed. No numerical results yet.

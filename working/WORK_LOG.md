@@ -41,3 +41,7 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 - Source HEAD eaf80358e8f31bc70d38a0d1f3db6c1a3dc14a7e. Owner emphasized acceptance of the existing manuscript rather than a new paper. Re-read original reviewer reports and mapped requirements to completed evidence and remaining gaps.
 - Added working/REVISION_SCOPE.md, updated master checkpoint. Finish current dense experiment; no new open-ended geometry search. Prioritize direct reviewer responses, concise theory correction, full cost accounting, accurate claims, literature distinction and 12-page revision.
 - No new experiments, manuscript edits, editorial contact, or deletion in this work unit.
+
+## 2026-12-03 — Dense startup serialization fix
+
+- Source HEAD 0b12e91cfe9b030f8ca3a39deb864aeab3518ca8. User observed 3 passing tests, then JSON TypeError for NumPy int64 before calibration. Patched excluded/reserve ID serialization and added regression test. No protocol change; updated tests not executed here. Await rerun.

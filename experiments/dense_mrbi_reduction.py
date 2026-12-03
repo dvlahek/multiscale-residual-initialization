@@ -235,6 +235,11 @@ def evaluate(w,b,method,coef,budget):
         online_J=0,residual=final,success=int(final<=TOL),seconds=time.perf_counter()-start)
 
 
+def sorted_ids(values):
+    """Return sorted native Python integers for JSON cohort metadata."""
+    return sorted(map(int, values))
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--out",type=Path,default=Path("outputs/dense_mrbi_reduction_dev"))
@@ -258,8 +263,8 @@ def main():
     x=scaler.transform(ds.data[fit_ids])
     xd=scaler.transform(ds.data[dev_ids])
     meta=dict(completed=False,regime="breast_gaussian16",dim=D,seeds=SEEDS,seed=SEED,
-        fit_ids=fit_ids.tolist(),eval_ids=dev_ids.tolist(),excluded_previous_ids=sorted(excluded),
-        reserve_ids=sorted(set(remaining)-set(dev_ids)-excluded),scales=SCALES,rms=RMS,t_values=T_VALUES,
+        fit_ids=fit_ids.tolist(),eval_ids=dev_ids.tolist(),excluded_previous_ids=sorted_ids(excluded),
+        reserve_ids=sorted_ids(set(remaining)-set(dev_ids)-excluded),scales=SCALES,rms=RMS,t_values=T_VALUES,
         directions=DIRECTIONS,methods=METHODS,budgets=BUDGETS,primary_budget=80,
         primary_contrast="multi versus rms",success_tol=TOL,root_distance_tol=ROOT_DISTANCE,
         primary_gate="mean seed success gain >= .02 and mean paired log10 residual reduction >= .05; no confirmation unless both pass",

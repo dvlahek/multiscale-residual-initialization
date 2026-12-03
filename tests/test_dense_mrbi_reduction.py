@@ -47,3 +47,15 @@ def test_capped_solver_and_early_convergence():
     state,s=evaluate(w,b,"zero",{},20)
     assert s["total_F"]<=20 and s["total_F"]==s["solver_F"]+1
     assert s["success"]==int(np.linalg.norm(state-np.tanh(b))<=TOL)
+
+
+def test_cohort_metadata_json_serialization():
+    import json
+    from experiments.dense_mrbi_reduction import sorted_ids
+    remaining = np.array([4, 2, 1, 3], dtype=np.int64)
+    dev_ids = np.array([2], dtype=np.int64)
+    excluded = set(np.array([4], dtype=np.int64))
+    meta = dict(excluded_previous_ids=sorted_ids(excluded),
+                reserve_ids=sorted_ids(set(remaining)-set(dev_ids)-excluded))
+    assert json.loads(json.dumps(meta)) == dict(excluded_previous_ids=[4], reserve_ids=[1, 3])
+    assert all(type(v) is int for values in meta.values() for v in values)
