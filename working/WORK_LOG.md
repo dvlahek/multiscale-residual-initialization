@@ -81,3 +81,7 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-03 — MRBI–RFI continuity source check
 
 - Source HEAD f3796a7600e891aba8a1b43765f25e13c8cca7fe. Reopened original LaTeX and code and RFI/augmented-family implementations. Documented genuine Newton-correction and residual-observation links, precise limits and existing same-setting weight-grid comparison in working/MRBI_RFI_CONTINUITY.md. RFI distinct calibrated improvement, not mathematical reduction of historical optimizer. No new experiments or manuscript/editor changes.
+
+## 2026-12-03 — Stage 1 manuscript methodology
+
+- Source HEAD 4927e6ef698c6c28ff572ad9d78ecc071c8e7ada. Inspected uploaded original LaTeX archive; created local-only stage1 package with revised methodology and integrated draft. Both LaTeX builds succeeded (3-page methodology preview, 14-page integrated working copy). Original manuscript and correspondence not committed. All legacy sections outside methodology still need revision; no submission-ready claim. Next exhibits and results rewrite. No new experiments or editor contact.
