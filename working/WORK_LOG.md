@@ -126,3 +126,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-04 — Stage 5 selective compression
 
 - Source HEAD 825aad038a3fda0a3a7b553ffb45a84f9d1683b7. Compressed seven equation displays into prose, added NFE/CI and nominal RFI terminology, single-column comparison diagram, Holm-adjusted values in Table IV from existing p-values, clarified Table I and Table VI placement. User requires word-level blue marking for minor original-text edits; cumulative new text remains blue. Local Stage 5 ZIP and clean/marked PDFs, 11 pages, checked compilation and matching extracted text except discretionary hyphen, unchanged previous CSVs/bibliographies/plot files. Generator syntax checked, not rerun. No manuscript committed, new experiments or editorial contact. Continue technical reproducibility, supplement and response.
+
+
+## 2026-12-04 — Stage 6 independent critique addressed
+
+- Source HEAD 65c4e54087030ae50bb57b9f58c7b0a483072700. Recomputed target and static-cross descriptive comparisons from Stage 5 CSVs; inspected static control implementation and scalar confirmation config code. Added full additional method and target reporting, corrected abstract to <200 words, related work/intro/definitions/limitations and references, standardized NFE. Added interim supplementary results and cost provenance CSVs; raw calibration files absent, full timing verification pending. Both local manuscript PDFs 11 pages, 3-page interim supplement, original data and methodology unchanged. Stage 6 local ZIP only; see checkpoint for hash and remaining work. No new experiment or editor contact.
