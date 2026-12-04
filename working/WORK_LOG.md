@@ -141,3 +141,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-04 — Stage 8 scientific narrative polish
 
 - Source HEAD e6f98dcc392679445d7df22c36b34ad75b98bbc2. Owner requests confident scientific interpretation, no repeated defenses, original IEEE TNNLS style. Reopened style reference and exact Stage 7 source. Verified 11/11 mean residual wins against each static initializer across tested solver/budget cells using aggregate CSVs; checked paired image wins. Revised narrative and contributions, consolidated general scope restrictions in Limitations, preserved mathematical assumptions and negative results. Abstract 197 source words, both PDFs 11 pages, normalized full text matches; minor bibliography pagination difference. Original numeric exhibits, equations/propositions/proofs and supplement unchanged. Stage 8 local package only; no new experiments or editor contact. Remaining timing provenance, supplement/data availability, bios and reviewer response.
+
+
+## 2026-12-04 — Stage 9 expanded supplement
+
+- Source HEAD c3dc6bda2bb460c9c8c14bcf8ccbce0f7650e4bf. Created 14-page supplementary PDF and aggregate data/reconstruction package, expanded implementation and numerical/cost/statistical results. Corrected supplemental learned-solver labels, recovered indexed calibration config fields and verified all rounded Table V costs. Main article and both PDFs unchanged byte-for-byte. Both ZIPs pass CRC. Raw config bytes and per-instance data unavailable, not independently rehashed or statistically reanalyzed. No new experiments or editor contact. See master for hashes and pending submission tasks.
