@@ -121,3 +121,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-04 — Targeted continuity bridge and compact related work
 
 - Source HEAD edc72d25be8caebc6865c31cfd01b4c91d4e2372. Added Newton and Gaussian normal-equation bridge, explicit original MRBI cost rationale, corrected solver return rule. Shortened Related Work ~30%, integrated numbered citations, preserved all previous citation keys in main.tex and original wording where retained. Local clean/blue 11-page builds verified, numeric exhibits unchanged. Citation preference recorded. Remaining audit and supplement/response pending. No new experiments, manuscript committed or editorial contact.
+
+
+## 2026-12-04 — Stage 5 selective compression
+
+- Source HEAD 825aad038a3fda0a3a7b553ffb45a84f9d1683b7. Compressed seven equation displays into prose, added NFE/CI and nominal RFI terminology, single-column comparison diagram, Holm-adjusted values in Table IV from existing p-values, clarified Table I and Table VI placement. User requires word-level blue marking for minor original-text edits; cumulative new text remains blue. Local Stage 5 ZIP and clean/marked PDFs, 11 pages, checked compilation and matching extracted text except discretionary hyphen, unchanged previous CSVs/bibliographies/plot files. Generator syntax checked, not rerun. No manuscript committed, new experiments or editorial contact. Continue technical reproducibility, supplement and response.

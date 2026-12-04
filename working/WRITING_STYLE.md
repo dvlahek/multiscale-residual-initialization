@@ -18,3 +18,8 @@ The author explicitly rejects rewriting the whole article. TNNLS style guidance 
 ## Citation style clarification — 2026-12-04
 
 Integrate references into descriptions of methods or statements using numbered IEEE citations. Avoid author-led sentences such as “Sambharya et al. [14]” in newly written text. Retain valid original wording and use the author's style only for necessary changes and additions. Compress repetition, especially in Related Work, without dropping reviewer-requested literature or the comparison to learned solvers.
+
+
+## Word-level marking clarification — 2026-12-04
+
+For minimal edits to original sentences, mark only the replaced word, abbreviation or clause blue; preserve unchanged surrounding words black. Existing additions remain cumulatively blue. Moving an unchanged original formula inline is a layout change, not a reason to color its whole sentence blue.
