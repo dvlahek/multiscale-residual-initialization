@@ -146,3 +146,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-04 — Stage 9 expanded supplement
 
 - Source HEAD c3dc6bda2bb460c9c8c14bcf8ccbce0f7650e4bf. Created 14-page supplementary PDF and aggregate data/reconstruction package, expanded implementation and numerical/cost/statistical results. Corrected supplemental learned-solver labels, recovered indexed calibration config fields and verified all rounded Table V costs. Main article and both PDFs unchanged byte-for-byte. Both ZIPs pass CRC. Raw config bytes and per-instance data unavailable, not independently rehashed or statistically reanalyzed. No new experiments or editor contact. See master for hashes and pending submission tasks.
+
+
+## 2026-12-04 — Stage 10 main manuscript precision
+
+- Source HEAD 89f6196579b26eedb5c44c37172008cc07fd47d6. Addressed follow-up critique by refining Newton motivation, abstract detector limitation and terminology, scale claim, dense development comparison and 40-evaluation residual convergence. Verified exact CIFAR CSV reductions and dense success differences. Only two main source files and PDFs changed, plus README; supplement/data unchanged. Both builds 11 pages, normalized text identical, no overfull boxes or unresolved references. Local package hash in master checkpoint. No new experiments or editorial contact.
