@@ -117,3 +117,7 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-04 — Targeted continuity suggestions assessed
 
 - Source HEAD 42744b261dfc843f39e00ccb8072c463b48ea654. Reopened compact manuscript source. Accepted four targeted additions in principle, with corrected unregularized-bound statement, explicit Gaussian cross-moment normal-equation derivation, structural/zero-scale limitations and measured cost rationale. Recorded in MASTER_CHECKPOINT. No manuscript edit or new run.
+
+## 2026-12-04 — Targeted continuity bridge and compact related work
+
+- Source HEAD edc72d25be8caebc6865c31cfd01b4c91d4e2372. Added Newton and Gaussian normal-equation bridge, explicit original MRBI cost rationale, corrected solver return rule. Shortened Related Work ~30%, integrated numbered citations, preserved all previous citation keys in main.tex and original wording where retained. Local clean/blue 11-page builds verified, numeric exhibits unchanged. Citation preference recorded. Remaining audit and supplement/response pending. No new experiments, manuscript committed or editorial contact.

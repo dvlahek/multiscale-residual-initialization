@@ -14,3 +14,7 @@ Current local package: TPAMI_revision_stage2_author_style_blue.zip SHA256 2c0b62
 ## Binding clarification — 2026-12-04
 
 The author explicitly rejects rewriting the whole article. TNNLS style guidance applies ONLY to genuinely new or scientifically necessary changed text. Preserve all still-valid original sentences, equations, paragraphs, headings and captions verbatim and black. Compare each edit against the originally submitted main.tex. Mark only additions or actual replacements blue, including changed clauses where feasible. Whole blocks may be blue only when scientifically necessary. Never make a paraphrase black merely to reduce blue coverage. Do not edit original prose just for stylistic consistency. Preserve the original organization where possible, and justify substantive deletions or rearrangements. This clarification supersedes earlier guidance allowing wholesale replacement. All subsequent edits must follow it.
+
+## Citation style clarification — 2026-12-04
+
+Integrate references into descriptions of methods or statements using numbered IEEE citations. Avoid author-led sentences such as “Sambharya et al. [14]” in newly written text. Retain valid original wording and use the author's style only for necessary changes and additions. Compress repetition, especially in Related Work, without dropping reviewer-requested literature or the comparison to learned solvers.
