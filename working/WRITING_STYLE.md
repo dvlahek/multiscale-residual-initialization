@@ -23,3 +23,8 @@ Integrate references into descriptions of methods or statements using numbered I
 ## Word-level marking clarification — 2026-12-04
 
 For minimal edits to original sentences, mark only the replaced word, abbreviation or clause blue; preserve unchanged surrounding words black. Existing additions remain cumulatively blue. Moving an unchanged original formula inline is a layout change, not a reason to color its whole sentence blue.
+
+
+## Scientific narrative clarification — 2026-12-04
+
+Lead with the method construction, mathematical results and measured advantages, as in the author's TNNLS article. Interpret the results directly using the relevant tables and figures, including the consistency of improvements across evaluation limits and individual samples. Keep one concise Limitations subsection for broad scope restrictions rather than repeating them throughout Results and Conclusion. Retain the assumptions next to mathematical propositions, all relevant negative experimental findings, prespecified versus additional comparisons, and the distinction between historical MRBI and RFI. Do not write the manuscript as an activity log or a response letter. End the conclusion with the supported scientific contribution. Use cumulative word-level blue marking against the original submission.
