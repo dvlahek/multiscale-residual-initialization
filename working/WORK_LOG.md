@@ -101,3 +101,7 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-03 — Stage 3 full manuscript narrative
 
 - Source HEAD caa8600edfd7c9cfa1c66f9b34405360a6030aef. Local-only Stage 3 package, revised front matter, related work and conclusion, verified reviewer references and matrix ensemble definitions, 10-page clean and cumulative blue PDFs. No changes to numerical evidence or methodology equations. Obsolete appendix preserved as historical source only. Next point-by-point response, authors and final layout/evidence checks. No new experiments or editor contact.
+
+## 2026-12-04 — Stage 3 recheck
+
+- Source HEAD e5b31405bad5d0f306d6b56698e6f18579a3dfc4. Reopened exact local Stage 3 package and original reviews, reran exhibit generator separately; manifest and CSV checks pass. Inspected PDF pair and solver implementations. Documented concrete corrections and remaining risk in working/STAGE3_AUDIT.md. No manuscript edit, new runs or editorial contact.
