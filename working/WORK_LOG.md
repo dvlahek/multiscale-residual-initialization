@@ -109,3 +109,7 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-04 — Selective revision correction
 
 - Source HEAD ef9ed813cbbdeef9b56d08f88b1812e8c46a72ae. Owner clarified style applies only to additions/necessary changes. Restored original wording and equations in local Stage 3, selective blue markup, verified matching 12-page builds and unchanged numeric exhibits. Updated binding WRITING_STYLE.md. No new experiments. Technical audit corrections and final 12-page layout remain pending.
+
+## 2026-12-04 — Compact selective revision and title
+
+- Source HEAD ac395a5e289d0ec8285725fe55b3b8c724c9c3b9. Shortened II-B/C/D and III-A, removed duplicate residual definition, added "and Feedback" in blue to original title. Verified both 11-page local builds and unchanged result exhibits. Free space for biographies, final length unverified until real author details added. No new experiments or manuscript committed. Continue audit fixes, supplement and response.
