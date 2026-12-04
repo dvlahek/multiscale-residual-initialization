@@ -105,3 +105,7 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-04 — Stage 3 recheck
 
 - Source HEAD e5b31405bad5d0f306d6b56698e6f18579a3dfc4. Reopened exact local Stage 3 package and original reviews, reran exhibit generator separately; manifest and CSV checks pass. Inspected PDF pair and solver implementations. Documented concrete corrections and remaining risk in working/STAGE3_AUDIT.md. No manuscript edit, new runs or editorial contact.
+
+## 2026-12-04 — Selective revision correction
+
+- Source HEAD ef9ed813cbbdeef9b56d08f88b1812e8c46a72ae. Owner clarified style applies only to additions/necessary changes. Restored original wording and equations in local Stage 3, selective blue markup, verified matching 12-page builds and unchanged numeric exhibits. Updated binding WRITING_STYLE.md. No new experiments. Technical audit corrections and final 12-page layout remain pending.
