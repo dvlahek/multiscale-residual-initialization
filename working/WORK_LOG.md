@@ -166,3 +166,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-04 — Stage 13 revision marking options
 
 - Source HEAD d8abccec03b5baa10a39a569c7a96533a7969e70. Owner noted extensive blue marking. Created optional blue margin-bar/blue-caption compact marked PDF, retaining traditional full-blue and clean builds. No changes to scientific wording, numerical exhibits or supplement. 11 pages, verified aligned text and margin marks; archive hash in master. No experiments or editorial contact.
+
+
+## 2026-12-04 — Response to reviewers draft
+
+- Source HEAD e22fb7ce3953655e70c0e6be44ad66f771127741. Created separate local 12-page point-by-point DOCX using the owner's supplied format, verified 76 verbatim source lines, checked section/equation/table and supplementary references against Stage 13. Pending final author metadata, 12-page manuscript verification, category correction and code/data availability. No new experiments or editor contact; private correspondence not committed.
