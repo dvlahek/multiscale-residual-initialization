@@ -113,3 +113,7 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-04 — Compact selective revision and title
 
 - Source HEAD ac395a5e289d0ec8285725fe55b3b8c724c9c3b9. Shortened II-B/C/D and III-A, removed duplicate residual definition, added "and Feedback" in blue to original title. Verified both 11-page local builds and unchanged result exhibits. Free space for biographies, final length unverified until real author details added. No new experiments or manuscript committed. Continue audit fixes, supplement and response.
+
+## 2026-12-04 — Targeted continuity suggestions assessed
+
+- Source HEAD 42744b261dfc843f39e00ccb8072c463b48ea654. Reopened compact manuscript source. Accepted four targeted additions in principle, with corrected unregularized-bound statement, explicit Gaussian cross-moment normal-equation derivation, structural/zero-scale limitations and measured cost rationale. Recorded in MASTER_CHECKPOINT. No manuscript edit or new run.
