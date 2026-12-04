@@ -171,3 +171,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-04 — Response to reviewers draft
 
 - Source HEAD e22fb7ce3953655e70c0e6be44ad66f771127741. Created separate local 12-page point-by-point DOCX using the owner's supplied format, verified 76 verbatim source lines, checked section/equation/table and supplementary references against Stage 13. Pending final author metadata, 12-page manuscript verification, category correction and code/data availability. No new experiments or editor contact; private correspondence not committed.
+
+
+## 2026-12-04 — Stage 14 response and statistical precision
+
+- Source HEAD f8fe8d4321b811b12d4757b304d064f345c627a5. Implemented eight review-of-response corrections; preserved all original reviewer wording. Added exploratory unadjusted ImageNet accuracy p-value in response/main/supplement, verified p from recorded discordant counts, replaced identical-predictions claim with equal accuracy. Clarified MRBI-RFI motivation and removed-table rationale, matched-restart interpretation, common reference fitting and disjoint ImageNet calibration. Official IEEE default single-anonymous; manuscript-specific setting must be confirmed. Local 96-file ZIP, 11-page main, 14-page supplement and 12-page response; hashes in master. No new experiments, manuscript edits beyond targeted wording, external contact or private files committed.
