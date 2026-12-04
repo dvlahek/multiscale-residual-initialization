@@ -156,3 +156,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-04 — Stage 11 conclusion continuity
 
 - Source HEAD cc016b3c751e6aaaa45bbe5ea724b53c8ca52f17. Added owner-supplied conclusion sentence connecting original MRBI matched-budget findings to offline correction estimation. Both PDFs compiled to 11 pages, normalized text matches. Supplement and data unchanged. Local 89-file package hash in master. Availability statement pending explicit public release decision; no visibility change, manuscript committed, new experiments or editor contact.
+
+
+## 2026-12-04 — Stage 12 mathematical continuity
+
+- Source HEAD a9f5ffc0c96231f71305aa5434080cd25e5ad5cc. Addressed three bridge comments in III-E/F and added empirical motivation in Introduction; clarified estimator-specific rank bound, P/W cross-moment relation and inverse-action regularization. Preserved all mathematical equations/propositions/proofs and experimental data, including supplement. Conclusion unchanged (already addressed). Both PDFs 11 pages, normalized text equal, successful builds. Local archive hash in master. No new experiments, manuscript committed, repository visibility change or editorial contact.
