@@ -161,3 +161,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-04 — Stage 12 mathematical continuity
 
 - Source HEAD a9f5ffc0c96231f71305aa5434080cd25e5ad5cc. Addressed three bridge comments in III-E/F and added empirical motivation in Introduction; clarified estimator-specific rank bound, P/W cross-moment relation and inverse-action regularization. Preserved all mathematical equations/propositions/proofs and experimental data, including supplement. Conclusion unchanged (already addressed). Both PDFs 11 pages, normalized text equal, successful builds. Local archive hash in master. No new experiments, manuscript committed, repository visibility change or editorial contact.
+
+
+## 2026-12-04 — Stage 13 revision marking options
+
+- Source HEAD d8abccec03b5baa10a39a569c7a96533a7969e70. Owner noted extensive blue marking. Created optional blue margin-bar/blue-caption compact marked PDF, retaining traditional full-blue and clean builds. No changes to scientific wording, numerical exhibits or supplement. 11 pages, verified aligned text and margin marks; archive hash in master. No experiments or editorial contact.
