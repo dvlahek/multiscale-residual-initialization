@@ -151,3 +151,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-04 — Stage 10 main manuscript precision
 
 - Source HEAD 89f6196579b26eedb5c44c37172008cc07fd47d6. Addressed follow-up critique by refining Newton motivation, abstract detector limitation and terminology, scale claim, dense development comparison and 40-evaluation residual convergence. Verified exact CIFAR CSV reductions and dense success differences. Only two main source files and PDFs changed, plus README; supplement/data unchanged. Both builds 11 pages, normalized text identical, no overfull boxes or unresolved references. Local package hash in master checkpoint. No new experiments or editorial contact.
+
+
+## 2026-12-04 — Stage 11 conclusion continuity
+
+- Source HEAD cc016b3c751e6aaaa45bbe5ea724b53c8ca52f17. Added owner-supplied conclusion sentence connecting original MRBI matched-budget findings to offline correction estimation. Both PDFs compiled to 11 pages, normalized text matches. Supplement and data unchanged. Local 89-file package hash in master. Availability statement pending explicit public release decision; no visibility change, manuscript committed, new experiments or editor contact.
