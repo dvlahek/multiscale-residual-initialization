@@ -131,3 +131,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-04 — Stage 6 independent critique addressed
 
 - Source HEAD 65c4e54087030ae50bb57b9f58c7b0a483072700. Recomputed target and static-cross descriptive comparisons from Stage 5 CSVs; inspected static control implementation and scalar confirmation config code. Added full additional method and target reporting, corrected abstract to <200 words, related work/intro/definitions/limitations and references, standardized NFE. Added interim supplementary results and cost provenance CSVs; raw calibration files absent, full timing verification pending. Both local manuscript PDFs 11 pages, 3-page interim supplement, original data and methodology unchanged. Stage 6 local ZIP only; see checkpoint for hash and remaining work. No new experiment or editor contact.
+
+
+## 2026-12-04 — Stage 7 final minor review polish
+
+- Source HEAD 3fb238724ede7f69262f16055d047cb405f7249b. Six follow-up comments addressed; source verification revealed Static-cross and RFI-cross each fit 186,080 coefficients, with 480 extra fixed zero entries stored for RFI. Corrected manuscript and documented derivation in supplement. Abstract introduces MRBI; conclusion reduced; Offline NFE; aggregate-data scope; existing IGNN volume/pages independently verified via PubMed (IEEE landing page inaccessible). Added source-derived Anderson05, HyperDEQ and scale protocol details. Local 11-page clean/blue and four-page supplement, data unchanged. See master for package hash and unresolved timing/author/response items. No manuscript committed, new experiments or editor contact.
