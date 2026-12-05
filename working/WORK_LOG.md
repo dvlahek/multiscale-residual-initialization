@@ -186,3 +186,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-05 — Minimal public research repository
 
 - Source HEAD 56ead2a29ebcf64a40fea1e4f00083547b08921c. Owner supplied new public repo dvlahek/mrbi-rfi. Committed selected scientific source, supporting modules, nine tests, 19 CSV summaries, short documentation and settings to main at e9e18640f35a970ac956bbf9103b4c775bc87a14. Verified original snapshot blob and all CSV hashes against Stage 15; no scientific algorithm changes, private material or workflows. Recomputed primary summary figures locally; clone failed due to DNS, so release tests not executed. Exact model/fit artifacts and raw outputs, license selection, clean clone test and availability statement remain pending.
+
+
+## 2026-12-05 — Reopen training experiments
+
+- Source HEAD 0d9b7ac6838a0af9abd1bf525cc5626bc10213e1. Owner requested additional experiments for R1. Added fine-tuning pilot and protocol in private working repository. Same pretrained MDEQ and parameter updates, fixed normalization, matched forward and phantom calls, disjoint development inputs, full calibration accounting, common and deployed validation. Source review only; GPU execution and pilot results pending. No new manuscript or public release changes.
