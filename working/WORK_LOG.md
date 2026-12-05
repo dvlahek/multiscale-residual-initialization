@@ -233,3 +233,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-05 — Stage 17 large-model narrative and color exhibits
 
 - Source HEAD 3d06d7b818147abe5c6c860419085763bdf5f1a5. Updated local Stage16-derived manuscript, supplementary protocol chronology and response letter per owner request. All main builds 12 pages, supplementary 18, response 13. Rebuilt three-dataset Fig. 2 and preserved CIFAR accuracy/local control in Fig. S5. Stage16 data/methodology/evaluation sources unchanged; exact archive SHA256 d9ab9ce4ba47de209c096c303f57f7659678473296b4ceb68fea474b27945580. Reviewed initial protocols and development-to-test selection history; no claim of independent graph confirmation. No private manuscript material or new public changes. Verify degree information and finalize release/availability and submission metadata before submission.
+
+
+## 2026-12-05 — Stage 18 response draft checked against original decision
+
+- Source HEAD 09bcf13e85180d2d39706fb9eeb097cc904907d8. Compared full supplied original review text with Stage17 response; preserved 76 source lines exactly after Markdown transport decoding. Updated B1/B2 response, R1 training pilot context and administrative wording. Local 13-page response draft, manuscript unchanged, editor not contacted.
