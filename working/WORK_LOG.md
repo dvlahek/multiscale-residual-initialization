@@ -198,3 +198,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-05 — MDEQ fine-tuning pilot results
 
 - Source HEAD 05646ae44f7fc990ea5a2760e23b3f2fd84505b1. Audited both runs in uploaded mdeq.zip, checked aggregate accounting against raw batch and validation logs. Results and limitations in validation/mdeq_training_pilot_results.md. RFI numerical benefit survives fine-tuning but accuracy ceiling and calibration cost prevent a positive training efficiency/generalization claim. No new GPU experiment or manuscript changes.
+
+
+## 2026-12-05 — MDEQ warm-up and IGNN development protocols
+
+- Source HEAD 50573a5f1adf5f2e273442bec571ad2dc42707b5. Added two private experiment programs, protocols and synthetic test modules. MDEQ random initialization/shared warm-up addresses accuracy ceiling and counts refits, training and target attainment. IGNN uses pinned CAT checkpoints, training-induced calibration and full-graph solver evaluation with matched controls and sparse multiplication accounting. No test-label access by default, no new numerical results. Source review only; user-side tests and smoke runs pending. Stage 15 and public release unchanged.
