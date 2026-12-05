@@ -223,3 +223,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-05 — IGNN final test-label results
 
 - Source HEAD 8c4d52fd42b1d1c24f2cfb7d60b3887229acc398. Audited final three-model ZIP, all 648 evaluation rows and 18 fit rows, recorded matched residuals, target accounting, repeated online timing and held-out accuracy in validation/ignn_rfi_test_results.md. Same transductive graph; timing confirmation not independent numerical graph validation. No new experiments or manuscript/public changes.
+
+
+## 2026-12-05 — Stage 16 main paper cross-architecture results
+
+- Source HEAD 5949573b585f313129bf581dffffb9b0ec18170d. User requested prominent main-paper treatment of three large datasets. Edited Stage15-derived local manuscript, added graph and MDEQ training sections/tables plus new abstract/conclusion contribution; retained scale findings in prose and complete supplementary tables. All main builds 12 pages, supplement 17. ZIP SHA256 5f72ab31e1620a7811b0c4f950c5f530ebde913c0b29d6a071eb7bc3c385eaa8. Original CSV-derived exhibits and provenance included, no private manuscript files committed. Response alignment and public reproducibility work remain pending.
