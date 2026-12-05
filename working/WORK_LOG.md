@@ -193,3 +193,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 - Source HEAD 0d9b7ac6838a0af9abd1bf525cc5626bc10213e1. Owner requested additional experiments for R1. Added fine-tuning pilot and protocol in private working repository. Same pretrained MDEQ and parameter updates, fixed normalization, matched forward and phantom calls, disjoint development inputs, full calibration accounting, common and deployed validation. Source review only; GPU execution and pilot results pending. No new manuscript or public release changes.
 
 - Added synthetic training tests covering all five methods. Tests not yet executed.
+
+
+## 2026-12-05 — MDEQ fine-tuning pilot results
+
+- Source HEAD 05646ae44f7fc990ea5a2760e23b3f2fd84505b1. Audited both runs in uploaded mdeq.zip, checked aggregate accounting against raw batch and validation logs. Results and limitations in validation/mdeq_training_pilot_results.md. RFI numerical benefit survives fine-tuning but accuracy ceiling and calibration cost prevent a positive training efficiency/generalization claim. No new GPU experiment or manuscript changes.

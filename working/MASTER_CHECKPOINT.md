@@ -238,3 +238,8 @@ Owner reopened experimental work specifically for Reviewer 1's training applicab
 
 
 Added tests/test_mdeq_training.py with five method-parametrized synthetic CPU cases for calibration accounting, matched coefficient counts, fixed and target-limited solve accounting and nonzero gradients through the implicit layer. Test execution is pending on the user's clone; no passing-test claim.
+
+
+## MDEQ fine-tuning pilots received — 2026-12-05
+
+Directly verified uploaded mdeq.zip against protocol; see validation/mdeq_training_pilot_results.md. Both runs complete and internally consistent. Numerical RFI advantage retained in all-parameter fine-tuning: fixed budget validation cross vs learned2 -9.23%, vs zero -44.25%, matched local comparable. Target pilot 93/256 below-cap batches versus zero 0; overall sample-map work including calibration +19.92% vs zero. One-seed timings variable, no speedup claim. All methods already 100% accurate on pretrained training-set subsets before fine-tuning, so no training accuracy/generalization claim. Next: proper from-scratch/common-warmup training with disjoint held-out validation, paired seeds and calibration amortization, plus IGNN cross-architecture study. Stage 15 and public release unchanged.
