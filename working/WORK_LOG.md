@@ -258,3 +258,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-05 — Stage 20 related-work revision and cost statement
 
 - Source HEAD 156c7b3793d8c0a948dc1923bd9629586d0ffe0e. Owner approved abstract and online-time statement; requested non-defensive expanded related work without repetitive contribution statements. Merged II-C/D, added two sourced graph references, shortened repetition and aligned response numbering. Verified 39.85% mean paired reduction in IGNN online time vs zero excluding calibration. Compiled all three single-file sources, checked 12/12/18 pages and 14-page response, normalized text equality, unchanged numerical CSVs and mathematical/exhibit environments. Local ZIP 66 entries, CRC passed, SHA256 1e4f9aa14b93f0c5274bb6229810aee657aed3a092bf5aa675f47608f4eee38a. No new experiments, editor contact, or public repo changes.
+
+
+## 2026-12-05 — Stage 21 style and learned-solver positioning
+
+- Source HEAD ae7abdcbbccf25dd20dc02f1acc3d71f0f6fa8a2. Restored precise II-A comparison required by R2.4, linked III-E to defect correction, removed prose colon/semicolon connectors in main, supplement and author responses, added limited truthful code-availability statement and retained confirmed biographies. Reviewed exact TNNLS style reference, checked IGNN-Solver source. Verified 12/12/18/14 pages, unchanged data/math/exhibits and reviewer text. Local ZIP 66 entries CRC passed, SHA256 9335fb205ac2734b63cd63913983bcfdd7b86d1e4ada4ab7eac5ef10ca46b19d. No public release edits or editor contact.
