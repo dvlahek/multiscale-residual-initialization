@@ -268,3 +268,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-05 — Extend public repository with graph/training code
 
 - Source HEAD 1d4aba9f1e5220b8665e3bbcc63b53942340b9d3. Public commit 3e50aaeed8f8612267c78f163ac70dfe8ecc7b97 adds three exact experimental scripts, three tests, OGB dependency, run instructions and four selected numerical CSVs. Verified source blob identity, pinned public CAT checkpoint availability and public CSV headline calculations. No model copies, private material or new runs. License awaiting author approval and clean clone tests pending; Stage21 manuscript unchanged.
+
+
+## 2026-12-05 — Public code license
+
+- Owner approved MIT. Public commit 9d15a1d45fcb4e55aeab3dbe5917503eb427b41c adds LICENSE and README note. Public HEAD verified. No tests or experiments executed, no private material released.
