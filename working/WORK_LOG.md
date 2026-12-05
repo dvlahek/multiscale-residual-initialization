@@ -176,3 +176,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-04 — Stage 14 response and statistical precision
 
 - Source HEAD f8fe8d4321b811b12d4757b304d064f345c627a5. Implemented eight review-of-response corrections; preserved all original reviewer wording. Added exploratory unadjusted ImageNet accuracy p-value in response/main/supplement, verified p from recorded discordant counts, replaced identical-predictions claim with equal accuracy. Clarified MRBI-RFI motivation and removed-table rationale, matched-restart interpretation, common reference fitting and disjoint ImageNet calibration. Official IEEE default single-anonymous; manuscript-specific setting must be confirmed. Local 96-file ZIP, 11-page main, 14-page supplement and 12-page response; hashes in master. No new experiments, manuscript edits beyond targeted wording, external contact or private files committed.
+
+
+## 2026-12-05 — Stage 15 author information
+
+- Source HEAD 3c4522dcd8fccaa613ad13f2e81b3a11f7a5af45. Inserted author names, FOI affiliation, public institutional e-mails, corresponding-author designation, supplied translated biographies and cropped photos. All three builds 11 pages inclusive of author details; science, data, bibliography and supplement unchanged. Updated four response paragraphs on article category/length, all reviewer quotes unchanged. Local 99-file archive and 12-page response hashes in master. Confirm corresponding author and submission-specific anonymity; finish code/data release and category correction. No private files committed or editorial contact.
