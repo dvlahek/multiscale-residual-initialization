@@ -235,3 +235,6 @@ Owner created dvlahek/mrbi-rfi (already public and empty) and authorized a conci
 ## Additional training study — 2026-12-05
 
 Owner reopened experimental work specifically for Reviewer 1's training applicability and downstream-efficiency concerns. Added experiments/mdeq_training.py and validation/mdeq_training_protocol.md. Source-reviewed against pinned upstream MDEQ and existing ridge, correction and Anderson implementations. First pilot uses same pretrained CIFAR large weights, all parameter gradients, fixed normalization statistics, five tracked phantom steps, paired data order, separately costed refits and five initialization methods. Development-only splits; no official test data. Report fixed-budget and separate target-limited training, common zero40 validation and deployed validation, all costs and failures. No claims of actual results, no GPU run here; from-scratch training and independent confirmation remain separate next experiments. Stage 15 manuscript/response and public repository unchanged.
+
+
+Added tests/test_mdeq_training.py with five method-parametrized synthetic CPU cases for calibration accounting, matched coefficient counts, fixed and target-limited solve accounting and nonzero gradients through the implicit layer. Test execution is pending on the user's clone; no passing-test claim.
