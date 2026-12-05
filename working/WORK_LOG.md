@@ -181,3 +181,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-05 — Stage 15 author information
 
 - Source HEAD 3c4522dcd8fccaa613ad13f2e81b3a11f7a5af45. Inserted author names, FOI affiliation, public institutional e-mails, corresponding-author designation, supplied translated biographies and cropped photos. All three builds 11 pages inclusive of author details; science, data, bibliography and supplement unchanged. Updated four response paragraphs on article category/length, all reviewer quotes unchanged. Local 99-file archive and 12-page response hashes in master. Confirm corresponding author and submission-specific anonymity; finish code/data release and category correction. No private files committed or editorial contact.
+
+
+## 2026-12-05 — Minimal public research repository
+
+- Source HEAD 56ead2a29ebcf64a40fea1e4f00083547b08921c. Owner supplied new public repo dvlahek/mrbi-rfi. Committed selected scientific source, supporting modules, nine tests, 19 CSV summaries, short documentation and settings to main at e9e18640f35a970ac956bbf9103b4c775bc87a14. Verified original snapshot blob and all CSV hashes against Stage 15; no scientific algorithm changes, private material or workflows. Recomputed primary summary figures locally; clone failed due to DNS, so release tests not executed. Exact model/fit artifacts and raw outputs, license selection, clean clone test and availability statement remain pending.
