@@ -208,3 +208,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-05 — MDEQ random-initialization seed 1 results
 
 - Source HEAD db41d9fe99ccaa65335de4cce0ee224031a20765. Audited five uploaded development files; all metrics and accounting internally consistent. Recorded accuracy/cost trade-off, exact paired exploratory tests and limitations in validation/mdeq_warmup_training_s1_results.md. RFI modestly reduces full sample-map work including calibration but learned static controls yield higher accuracy. Next repeat unchanged protocol on seeds2–5. No new runs or manuscript/public changes.
+
+
+## 2026-12-05 — MDEQ five-seed development results
+
+- Source HEAD e4dffdeb257181bb6676d4ad622b62954be20cc9. Audited uploaded seeds2–5 archive and original seed1 files; recorded per-seed accuracy/NFE, paired effects, exploratory intervals and timing anomaly in validation/mdeq_warmup_training_five_seeds.md. Numerical advantage reproduced but not accuracy or wall-time advantage. No new GPU runs or manuscript/public changes.

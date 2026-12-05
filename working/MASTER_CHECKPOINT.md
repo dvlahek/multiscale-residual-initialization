@@ -253,3 +253,8 @@ Owner approved two additional development experiments after the fine-tuning pilo
 ## MDEQ random-initialization development result — 2026-12-05
 
 Received complete seed-1 warm-up training outputs, audited all 8704 batch/18944 validation rows and aggregate costs; see validation/mdeq_warmup_training_s1_results.md. All five methods attain target in every continuation batch. RFI-cross saves 11.76% solve NFE vs zero and 5.71% vs Learned2; calibration-inclusive continuation savings 1.16% and 3.13%, overall incl warm-up 0.38% and 1.04%. Final common accuracies zero48.24, Learned2 53.13, Static-cross52.15, local50.39, cross49.80%. Cross +1.56pp vs zero (exploratory p=.403) but below learned controls. Feasibility and modest resource savings, no confirmed practical training advantage. Repeat unchanged protocol seeds2–5, retain all results, then assess independent confirmatory design. Manuscript and public release unchanged.
+
+
+## Five-seed MDEQ shared-warm-up results — 2026-12-05
+
+Audited seeds 1–5, 43520 batch and 94720 validation records. See validation/mdeq_warmup_training_five_seeds.md. All methods reach target .01 in all continuation batches. Cross mean paired solver-call reductions vs zero/learned2/static 11.60/4.97/3.62%, wins 5/5 each. Continuation incl fit savings 1.53/2.80/2.02%; vs learned controls 5/5 wins. Mean final common accuracy cross45.98%, zero46.91%, learned2 47.19%, static46.60%, local46.80%; no demonstrated accuracy noninferiority. Seed4 zero epoch3 anomalous time 13298.7s, retained and sensitivity documented, no runtime claim. Five development seeds, shared validation, no official test access. Continue IGNN and separately lock larger training protocol before test evaluation. No manuscript/public changes.
