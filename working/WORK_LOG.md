@@ -213,3 +213,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-05 — MDEQ five-seed development results
 
 - Source HEAD e4dffdeb257181bb6676d4ad622b62954be20cc9. Audited uploaded seeds2–5 archive and original seed1 files; recorded per-seed accuracy/NFE, paired effects, exploratory intervals and timing anomaly in validation/mdeq_warmup_training_five_seeds.md. Numerical advantage reproduced but not accuracy or wall-time advantage. No new GPU runs or manuscript/public changes.
+
+
+## 2026-12-05 — IGNN three-model development results
+
+- Source HEAD cd588cac3a594aadf4a659fd20d46406ef9da388. Audited three completed IGNN runs in uploaded ZIP; recorded all key effects, matched costs, limitations and recommended final held-out evaluation in validation/ignn_rfi_three_seeds.md. User attributed previous MDEQ timing anomaly to laptop sleep. No new runs or manuscript/public changes.
