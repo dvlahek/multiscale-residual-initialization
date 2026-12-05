@@ -228,3 +228,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-05 — Stage 16 main paper cross-architecture results
 
 - Source HEAD 5949573b585f313129bf581dffffb9b0ec18170d. User requested prominent main-paper treatment of three large datasets. Edited Stage15-derived local manuscript, added graph and MDEQ training sections/tables plus new abstract/conclusion contribution; retained scale findings in prose and complete supplementary tables. All main builds 12 pages, supplement 17. ZIP SHA256 5f72ab31e1620a7811b0c4f950c5f530ebde913c0b29d6a071eb7bc3c385eaa8. Original CSV-derived exhibits and provenance included, no private manuscript files committed. Response alignment and public reproducibility work remain pending.
+
+
+## 2026-12-05 — Stage 17 large-model narrative and color exhibits
+
+- Source HEAD 3d06d7b818147abe5c6c860419085763bdf5f1a5. Updated local Stage16-derived manuscript, supplementary protocol chronology and response letter per owner request. All main builds 12 pages, supplementary 18, response 13. Rebuilt three-dataset Fig. 2 and preserved CIFAR accuracy/local control in Fig. S5. Stage16 data/methodology/evaluation sources unchanged; exact archive SHA256 d9ab9ce4ba47de209c096c303f57f7659678473296b4ceb68fea474b27945580. Reviewed initial protocols and development-to-test selection history; no claim of independent graph confirmation. No private manuscript material or new public changes. Verify degree information and finalize release/availability and submission metadata before submission.
