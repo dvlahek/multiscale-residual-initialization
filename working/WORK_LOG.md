@@ -203,3 +203,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-05 — MDEQ warm-up and IGNN development protocols
 
 - Source HEAD 50573a5f1adf5f2e273442bec571ad2dc42707b5. Added two private experiment programs, protocols and synthetic test modules. MDEQ random initialization/shared warm-up addresses accuracy ceiling and counts refits, training and target attainment. IGNN uses pinned CAT checkpoints, training-induced calibration and full-graph solver evaluation with matched controls and sparse multiplication accounting. No test-label access by default, no new numerical results. Source review only; user-side tests and smoke runs pending. Stage 15 and public release unchanged.
+
+
+## 2026-12-05 — MDEQ random-initialization seed 1 results
+
+- Source HEAD db41d9fe99ccaa65335de4cce0ee224031a20765. Audited five uploaded development files; all metrics and accounting internally consistent. Recorded accuracy/cost trade-off, exact paired exploratory tests and limitations in validation/mdeq_warmup_training_s1_results.md. RFI modestly reduces full sample-map work including calibration but learned static controls yield higher accuracy. Next repeat unchanged protocol on seeds2–5. No new runs or manuscript/public changes.
