@@ -243,3 +243,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-05 — Stage 18 separated author ZIP
 
 - Source HEAD 9050797e14048ebe2739f2a4ae69bd6c4c746e65. Packaged Stage18 main CLEAN and MARKED sources/PDFs, compact marked alternative, supplement, response and exhibit data. Verified page counts, text equality after normalization, direct LaTeX inputs, ZIP CRC. 109 files, SHA256 aad67d951de8d713428d92000c5caaeca1280a443e5cae54dd4018c15fd88d6f. No editor contact or public changes; submission metadata and availability pending.
+
+
+## 2026-12-05 — Stage 18 single-file LaTeX package
+
+- Source HEAD 33b16758fb766dab714c860dca9aa35d3dc4c095. Consolidated all referenced LaTeX sections/tables into one main.tex for each of CLEAN and MARKED and one supplementary source. Compiled each source three passes, checked identical text and raster output across all 42 pages. ZIP 66 entries, CRC passed, SHA256 bd9c8344680f95f42e631b837e121172fbff7b88398eca55b719c02a9b85430a. No scientific content changes or manuscript/public repo files committed.
