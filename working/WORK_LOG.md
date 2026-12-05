@@ -238,3 +238,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-05 — Stage 18 response draft checked against original decision
 
 - Source HEAD 09bcf13e85180d2d39706fb9eeb097cc904907d8. Compared full supplied original review text with Stage17 response; preserved 76 source lines exactly after Markdown transport decoding. Updated B1/B2 response, R1 training pilot context and administrative wording. Local 13-page response draft, manuscript unchanged, editor not contacted.
+
+
+## 2026-12-05 — Stage 18 separated author ZIP
+
+- Source HEAD 9050797e14048ebe2739f2a4ae69bd6c4c746e65. Packaged Stage18 main CLEAN and MARKED sources/PDFs, compact marked alternative, supplement, response and exhibit data. Verified page counts, text equality after normalization, direct LaTeX inputs, ZIP CRC. 109 files, SHA256 aad67d951de8d713428d92000c5caaeca1280a443e5cae54dd4018c15fd88d6f. No editor contact or public changes; submission metadata and availability pending.
