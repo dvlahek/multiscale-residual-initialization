@@ -218,3 +218,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-05 — IGNN three-model development results
 
 - Source HEAD cd588cac3a594aadf4a659fd20d46406ef9da388. Audited three completed IGNN runs in uploaded ZIP; recorded all key effects, matched costs, limitations and recommended final held-out evaluation in validation/ignn_rfi_three_seeds.md. User attributed previous MDEQ timing anomaly to laptop sleep. No new runs or manuscript/public changes.
+
+
+## 2026-12-05 — IGNN final test-label results
+
+- Source HEAD 8c4d52fd42b1d1c24f2cfb7d60b3887229acc398. Audited final three-model ZIP, all 648 evaluation rows and 18 fit rows, recorded matched residuals, target accounting, repeated online timing and held-out accuracy in validation/ignn_rfi_test_results.md. Same transductive graph; timing confirmation not independent numerical graph validation. No new experiments or manuscript/public changes.
