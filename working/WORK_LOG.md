@@ -263,3 +263,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-05 — Stage 21 style and learned-solver positioning
 
 - Source HEAD ae7abdcbbccf25dd20dc02f1acc3d71f0f6fa8a2. Restored precise II-A comparison required by R2.4, linked III-E to defect correction, removed prose colon/semicolon connectors in main, supplement and author responses, added limited truthful code-availability statement and retained confirmed biographies. Reviewed exact TNNLS style reference, checked IGNN-Solver source. Verified 12/12/18/14 pages, unchanged data/math/exhibits and reviewer text. Local ZIP 66 entries CRC passed, SHA256 9335fb205ac2734b63cd63913983bcfdd7b86d1e4ada4ab7eac5ef10ca46b19d. No public release edits or editor contact.
+
+
+## 2026-12-05 — Extend public repository with graph/training code
+
+- Source HEAD 1d4aba9f1e5220b8665e3bbcc63b53942340b9d3. Public commit 3e50aaeed8f8612267c78f163ac70dfe8ecc7b97 adds three exact experimental scripts, three tests, OGB dependency, run instructions and four selected numerical CSVs. Verified source blob identity, pinned public CAT checkpoint availability and public CSV headline calculations. No model copies, private material or new runs. License awaiting author approval and clean clone tests pending; Stage21 manuscript unchanged.
