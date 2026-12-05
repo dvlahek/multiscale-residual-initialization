@@ -253,3 +253,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-05 — Stage 19 empirical and methodological continuity
 
 - Source HEAD a29d5a7ae303e6af934a1b94cc5b538765d08de6. Verified Gaussian 1.6 comparison and Newton proxy source; clarified difference between weight-grid counts and Table I independent final check. Edited main, supplement and four author response paragraphs, preserved reviewer text and all CSVs. Compiled clean/marked12 pages and supplement18, fixed microtype expansion and long-hash line break. Local single-source package 65 entries, CRC passed, SHA256 42d26a1357391d1f2bb6bcd81e2f7fea793d6098f7864fa3aa2d9df64a2cbeb7. No new GPU runs, editor contact or public changes; MiKTeX user-side check pending.
+
+
+## 2026-12-05 — Stage 20 related-work revision and cost statement
+
+- Source HEAD 156c7b3793d8c0a948dc1923bd9629586d0ffe0e. Owner approved abstract and online-time statement; requested non-defensive expanded related work without repetitive contribution statements. Merged II-C/D, added two sourced graph references, shortened repetition and aligned response numbering. Verified 39.85% mean paired reduction in IGNN online time vs zero excluding calibration. Compiled all three single-file sources, checked 12/12/18 pages and 14-page response, normalized text equality, unchanged numerical CSVs and mathematical/exhibit environments. Local ZIP 66 entries, CRC passed, SHA256 1e4f9aa14b93f0c5274bb6229810aee657aed3a092bf5aa675f47608f4eee38a. No new experiments, editor contact, or public repo changes.
