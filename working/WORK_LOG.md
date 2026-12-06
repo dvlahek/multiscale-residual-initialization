@@ -298,3 +298,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-06 — Locked single-calibration experiment
 
 - Source HEAD 0eed9ab66da7a2b8973fc77e3fbf383cc43302d6. Checked exact existing program and original config; locked one-setting sensitivity protocol (--refit-every 3) and preselected descriptive thresholds in validation/mdeq_single_calibration_protocol.md. CUDA unavailable locally; no runs or manuscript changes. User-side sequential GPU runs pending.
+
+
+## 2026-12-06 — Single-calibration results
+
+- Source HEAD 31673dbc03068045e7fb156fdf5447ba3c3d7013. Audited all five seeds from 1-5.zip, 75 epoch/43520 batch/94720 validation rows. Recorded exact summaries and locked gate failure in validation/mdeq_single_calibration_results.md. Matched original configs except refit schedule/path/timing/warmup hashes; all hashes differ. No main-text promotion, supplement-only sensitivity, no more experiments recommended. Stage21 unchanged.
