@@ -278,3 +278,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-05 — Release tests and original records
 
 - Source HEAD f6b1e3d6b6ba3e860253c3e28a151578b2d1d377. Verified exact public IGNN source/test hashes and executed 7 passing unit tests and 48-cell synthetic CPU smoke, all targets reached. DNS blocks clean clone; no full-suite claim. Local raw-results/config archive 54 entries CRC passed, SHA256 0283e173ba258e394ff9a610797c41e901c9245e647fe1d7e01cae231e946836; normalized paths only, all CSVs preserved, primary effects recomputed and Stage21 exhibit data matched. Local fitted-artifact collection script checks original hashes; actual five tensors unavailable here. No public repo change or manuscript edit.
+
+
+## 2026-12-06 — Windows checkout fix and frozen artifacts
+
+- Source HEAD 1f4cf0e39a1cf7ce52242de76f5d4d22c5df2502. User clean-clone tests 44/45 passed; confirmed CRLF hash exactly and fixed snapshot test in public commit 947706111f9618775f54b45c6ac1d74aa88e94b2. All five original tensors and configs received, verified and safely loaded; packaged sanitized public-ready archive and ran manifest verification. Missing mdeq_target/config.json for Hyper confirmation; binary upload and post-fix test rerun pending. Stage21 unchanged.
