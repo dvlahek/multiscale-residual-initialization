@@ -293,3 +293,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-06 — Complete frozen-artifact package
 
 - Received missing original target config; checked hash chain and exact test permutation, completed sanitized bundle (14 entries, SHA256 721f8e7e8e176d4dea35bb06ee987da825aa23087315aff2e590a3fd93e362db). All 11 manifest files verified. Binary publication pending. Discussed limited training refit-frequency sensitivity, not executed or implemented.
+
+
+## 2026-12-06 — Locked single-calibration experiment
+
+- Source HEAD 0eed9ab66da7a2b8973fc77e3fbf383cc43302d6. Checked exact existing program and original config; locked one-setting sensitivity protocol (--refit-every 3) and preselected descriptive thresholds in validation/mdeq_single_calibration_protocol.md. CUDA unavailable locally; no runs or manuscript changes. User-side sequential GPU runs pending.
