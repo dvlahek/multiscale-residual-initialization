@@ -333,3 +333,8 @@ User ran public clean clone pytest on Windows: 44 passed, 1 failed, 2 warnings (
 ## Windows full-suite confirmation — 2026-12-06
 
 User reported post-fix pytest output from public clone: 45 passed, 2 warnings in 14.70s. Warnings are PyTorch sparse invariant checks disabled and legacy weight_norm deprecation. Public HEAD verified as 947706111f9618775f54b45c6ac1d74aa88e94b2. This confirms user-side unit suite, not a full numerical/GPU reproduction. No changes to algorithms or manuscript needed for warnings. Pending binary artifact publication, missing original mdeq_target/config.json for Hyper confirmation, and submission category verification.
+
+
+## Complete fitted-artifact package — 2026-12-06
+
+Received original target config SHA256 d721084c819f7c439e822365204fd3b07d744ad8fc7a3de085c8ba80297d3749. Verified pinned revision, four frozen hashes, exact 256 target IDs from permutation seed97153 positions1000:1256, 1000 excluded confirmation IDs, disjoint pilot positions1256:1512. Added sanitized path-only config to prior public-ready bundle. Local TPAMI_fitted_artifacts_COMPLETE_PUBLIC.zip SHA256 721f8e7e8e176d4dea35bb06ee987da825aa23087315aff2e590a3fd93e362db, 14 entries, 4095582 bytes, CRC and all 11 manifest entries verified after extraction. Public binary publication still requires user-side upload. No full model replay. Owner discussed one additional single-calibration training sensitivity experiment, no authorization to run yet. Recommended fixed same five-seed protocol, report all outcomes briefly in supplement, main 1–2 sentences only if materially informative, maintain 12 pages. No manuscript changes or public repo changes.

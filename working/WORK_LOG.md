@@ -288,3 +288,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-06 — Windows test confirmation
 
 - User reports all 45 tests passing (14.70s), two PyTorch warnings, after CRLF fix. Public HEAD 947706111f9618775f54b45c6ac1d74aa88e94b2 verified. No public modifications or new experiments.
+
+
+## 2026-12-06 — Complete frozen-artifact package
+
+- Received missing original target config; checked hash chain and exact test permutation, completed sanitized bundle (14 entries, SHA256 721f8e7e8e176d4dea35bb06ee987da825aa23087315aff2e590a3fd93e362db). All 11 manifest files verified. Binary publication pending. Discussed limited training refit-frequency sensitivity, not executed or implemented.
