@@ -303,3 +303,8 @@ Append entries in chronological order. Each entry: date, relevant source HEAD/co
 ## 2026-12-06 — Single-calibration results
 
 - Source HEAD 31673dbc03068045e7fb156fdf5447ba3c3d7013. Audited all five seeds from 1-5.zip, 75 epoch/43520 batch/94720 validation rows. Recorded exact summaries and locked gate failure in validation/mdeq_single_calibration_results.md. Matched original configs except refit schedule/path/timing/warmup hashes; all hashes differ. No main-text promotion, supplement-only sensitivity, no more experiments recommended. Stage21 unchanged.
+
+
+## 2026-12-06 — Products replication branch
+
+- Branch experiment/ogbn-products-replication from 90fdbee0. Added separate driver, tests, requirements, locked protocol, README and sequential runner. Uses pinned CAT-MWBP training source and unchanged RFI functions. No full graph execution or manuscript changes.

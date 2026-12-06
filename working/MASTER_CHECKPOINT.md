@@ -348,3 +348,8 @@ Owner approved proceeding with at most 1–2 new main-text sentences if informat
 ## Completed single-calibration sensitivity — 2026-12-06
 
 Received all five seed logs, CRC and full record accounting checked. See validation/mdeq_single_calibration_results.md. Locked main-text gate failed: cross mean paired continuation reduction vs zero 1.8131% (<4%), accuracy -1.40625pp vs zero/-1.83594pp vs Learned2 (outside -1pp margin), 10/7680 target batches failed. All arms complete; all five warmup hashes differ from previous runs, schedule comparison exploratory. Retain Stage21 main training result and briefly report this sensitivity with all methods in supplement; no further experiments recommended. No manuscript or public repo changes.
+
+
+## ogbn-products branch — 2026-12-06
+
+Owner requested a separate second-graph replication branch after the single-calibration study. Locked protocol and added automatic official data acquisition, full-batch graph training and frozen evaluation with original RFI solver functions. Width32, rho=.95, fixed 20 epochs for feasibility, seeds0–2, same primary comparisons. CPU synthetic and full graph preflight requested before overnight Spark run; no real results yet. Main manuscript and public repository untouched.
